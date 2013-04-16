@@ -57,7 +57,9 @@ Question: We could learn what are personal opinions and make sure that each user
 
 Publications can have multiple versions.
 
-In general, everything is versioned, nothing is deleted
+In general, everything is versioned, nothing is deleted, audit log is retained.
+
+Where collaborative authoring is possible, real-time feedback and real-time authoring should be preferred (more Google Docs than Wikipedia).
 
 ## Public API ##
 
