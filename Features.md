@@ -118,3 +118,17 @@ We should provide ways for institutions, universities, departments to create pro
 Institutions should be able to submit publications in the name of the authors.
 
 Question: Do we simply in general allow that users can submit publications for anybody? What is the relation of the user who submitted the publication to the publication? Does he or she retain any specific privileges over the submission or are publications simply administrated collaboratively once they are published?
+
+## Private and institutional peer-review ##
+
+Users with private publications or institutions submitting publications could want internal peer-review to happen between members of the institution. Main use case here are conferences, where a conference can create an institutional account, upload some publications and its members can then peer-review them in the same automatic manner as general submissions, only peer-reviewers are selected between members.
+
+Question: How does this internal peer-review relate to site-wide peer-review? If publications pass it, do we also make publications site-wide? Maybe we should simply see standing of peer-reviewers site-wide and see if the publication would pass site-wide threshold and publish them or start collecting additional peer-reviews otherwise.
+
+Question: Do we really need internal peer-reviews? Wouldn't it be easier for conference organizers if they could tap into the whole community to peer-review publications? But then publications could leak before being presented at the conference? But this is probably issue already with site-wide peer-reviews?
+
+## Editor selections ##
+
+We could offer users to create personal collections of publications. Other users could not just subscribe to their own publications, but also to publications they picked for collections. So we could have not just search-based discovery of publications, but a more personalized approach, where users themselves would pick publications. Combined with institutional accounts this could be a way to run reading clubs, where reading club with suggest new readings through this feature.
+
+Question: Do we really want this to integrate into the site? Or should this be done by third-party services? Or even simply through blogs and social networks? On the other hand, Pinterest is all just about that and it seems a valuable service to provide to our users as well.
