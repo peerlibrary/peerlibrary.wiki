@@ -1,4 +1,4 @@
-_Brainstorming, feel free to add your own ideas. We will filter them and create a roadmap later._
+_Brainstorming, feel free to add your own ideas. We will filter and prioritize them later and create a roadmap._
 
 ## Natural search & autocompletion ##
 
