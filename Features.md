@@ -98,3 +98,7 @@ Users should be able to have a personal profile page which they can share and ot
 A way to embed author's bibliography into their homepage.
 
 This could be also an example of using our public API.
+
+## Deep linking ##
+
+URL should always present current visual state of the site's interface so that user can easily share it with others and others do not have to click and open windows or whatever to get to the same state. Eg., somebody reads a page of the publication and has a particular comment for one paragraph displayed. If he or she shares this, the other person should get exactly the same comment displayed.
