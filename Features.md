@@ -88,3 +88,13 @@ This somehow relates also to publications they personally uploaded.
 This should help authors maintain their personal bibliographies and manage their references.
 
 Question: What exactly is the difference between staring/following and add/bookmarking a publication?
+
+## Personal profile page ##
+
+Users should be able to have a personal profile page which they can share and others can immediately see what they are interested in, what they are publishing, so it can become their scientific identity page.
+
+## Embedded bibliography ##
+
+A way to embed author's bibliography into their homepage.
+
+This could be also an example of using our public API.
