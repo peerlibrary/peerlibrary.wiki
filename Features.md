@@ -104,3 +104,17 @@ This could be also an example of using our public API.
 ## Deep linking ##
 
 URL should always present current visual state of the site's interface so that user can easily share it with others and others do not have to click and open windows or whatever to get to the same state. Eg., somebody reads a page of the publication and has a particular comment for one paragraph displayed. If he or she shares this, the other person should get exactly the same comment displayed.
+
+## Private publications ##
+
+We should encourage users to upload their private documents as well, to use the same system they know, PeerLibrary, to discuss them and collaborate with others, making new and new versions.
+
+Question: For this, they should probably be able to create some (concept of) groups/projects for easier sharing between common collaborators?
+
+## Institutional accounts ##
+
+We should provide ways for institutions, universities, departments to create profile pages where they can aggregate publications of their members. Users should be able to be members of multiple institutions.
+
+Institutions should be able to submit publications in the name of the authors.
+
+Question: Do we simply in general allow that users can submit publications for anybody? What is the relation of the user who submitted the publication to the publication? Does he or she retain any specific privileges over the submission or are publications simply administrated collaboratively once they are published?
