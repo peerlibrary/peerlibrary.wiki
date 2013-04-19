@@ -132,3 +132,7 @@ Question: Do we really need internal peer-reviews? Wouldn't it be easier for con
 We could offer users to create personal collections of publications. Other users could not just subscribe to their own publications, but also to publications they picked for collections. So we could have not just search-based discovery of publications, but a more personalized approach, where users themselves would pick publications. Combined with institutional accounts this could be a way to run reading clubs, where reading club with suggest new readings through this feature.
 
 Question: Do we really want this to integrate into the site? Or should this be done by third-party services? Or even simply through blogs and social networks? On the other hand, Pinterest is all just about that and it seems a valuable service to provide to our users as well.
+
+## Links between papers ##
+
+We should collect information about links between papers: is paper citing another paper, does paper seems duplicate (plagiarism?) of another paper, is paper a continuation (new version?) of another paper, from same author or from other authors. So it would be useful not to just have links into the past (what the paper cites) but also into the future (who cites this paper) and horizontally (what is similar around, but not necessary directly linked).
