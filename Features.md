@@ -136,3 +136,9 @@ Question: Do we really want this to integrate into the site? Or should this be d
 ## Links between papers ##
 
 We should collect information about links between papers: is paper citing another paper, does paper seems duplicate (plagiarism?) of another paper, is paper a continuation (new version?) of another paper, from same author or from other authors. So it would be useful not to just have links into the past (what the paper cites) but also into the future (who cites this paper) and horizontally (what is similar around, but not necessary directly linked).
+
+This links could be made clickable directly on the displayed publication from the relevant part of the text (like citation).
+
+## External links ##
+
+Similar to internal links (links between papers) we could encourage users to add links to outside sources. For example, for less known terms they could make links to Wikipedia. So along the discussions and notes we could support making publications more "hyper" and linked to other web resources. In this way PDFs would become less static. While it is hard (impossible) to change PDFs it is relatively easy to overlay over them, in the sense of creating links for text displayed.
