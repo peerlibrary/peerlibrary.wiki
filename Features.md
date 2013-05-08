@@ -142,3 +142,7 @@ This links could be made clickable directly on the displayed publication from th
 ## External links ##
 
 Similar to internal links (links between papers) we could encourage users to add links to outside sources. For example, for less known terms they could make links to Wikipedia. So along the discussions and notes we could support making publications more "hyper" and linked to other web resources. In this way PDFs would become less static. While it is hard (impossible) to change PDFs it is relatively easy to overlay over them, in the sense of creating links for text displayed.
+
+## Glossary ##
+
+Collaborative glossary of scientific terms. Or should this be just external links.
