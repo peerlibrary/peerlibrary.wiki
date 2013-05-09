@@ -145,4 +145,20 @@ Similar to internal links (links between papers) we could encourage users to add
 
 ## Glossary ##
 
-Collaborative glossary of scientific terms. Or should this be just external links.
+Collaborative glossary of scientific terms and being possible to click on words in the displayed publication and retrieve their defintions.
+
+Question: Should this be just external links?
+
+## Rich-text references ##
+
+All text input forms are rich-text but users can trigger some special links by typing a reference (similar to how Facebook allows you to tag people in posts and comments). We could support:
+* @user
+* %paragraph
+* #wikipedia_reference/keyword, #wikipedia_reference#section
+* &other_paper, &other_paper%paragraph, &other_paper#section
+
+## LaTeX support ##
+
+You can use LaTeX if you type it in ``$ $`` for inline and ``$$ $$`` for stand-alone.
+
+Question: How does one type $ itself? How do we escape?
