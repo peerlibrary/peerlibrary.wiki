@@ -162,3 +162,7 @@ All text input forms are rich-text but users can trigger some special links by t
 You can use LaTeX if you type it in ``$ $`` for inline and ``$$ $$`` for stand-alone.
 
 Question: How does one type $ itself? How do we escape?
+
+## Collect comments on publications from Twitter ##
+
+Collect comments on publications from Twitter in a similar way [#arseniclife](http://www.slate.com/articles/health_and_science/science/2011/05/the_discovery_of_arsenicbased_twitter.single.html) hashtag was used.
