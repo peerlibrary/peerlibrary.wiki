@@ -166,3 +166,7 @@ Question: How does one type $ itself? How do we escape?
 ## Collect comments on publications from Twitter ##
 
 Collect comments on publications from Twitter in a similar way [#arseniclife](http://www.slate.com/articles/health_and_science/science/2011/05/the_discovery_of_arsenicbased_twitter.single.html) hashtag was used.
+
+## P2P or federation of installations ##
+
+To assure longevity of publications, comments, notes and everything else added to the PeerLibrary, it should support federation of all this data among many installations. The idea is that people can deploy their own installations and decide which part of all data published to federate. Maybe all, but maybe some will select only fields they personally are interested it. By having such federation built-in it would be much easier to establish redundancy, but also mirrors all around the world, getting data closer to users.
