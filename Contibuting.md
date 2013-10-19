@@ -1,1 +1,1 @@
-TODO
+See contributing.md file
