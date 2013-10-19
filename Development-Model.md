@@ -1,6 +1,6 @@
 Here is the development model for project members who have commit access:
 
-1. Create a new branch for the modular change you will be making. We are moving toward all pull requests that encompass major units to contain the following components by the time they are merged: internal API, code, documentation (which may be just descriptive comments in code), and tests.
+1. Create a new branch for the modular change you will be making. All pull requests that encompass major units to contain the following components by the time they are merged: internal API, code, documentation (which may be just descriptive comments in code), and tests.
 2. Make the change(s) in that branch on your local machine.
 3. Commit and push changes to the branch.
 4. Create a pull request for the proposed changes, as soon as you have some core part of it ready. This allows others to know about the changes you are working on.
