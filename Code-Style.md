@@ -1,6 +1,6 @@
 We are using young languages like [CoffeeScript](http://coffeescript.org/) and [Stylus](http://learnboost.github.io/stylus/) so best practices are not yet clearly established. Lint or similar tools which would help are not available as well. Still, we are trying to have a consistent code style to increase code readability. **Consistency is the main code style guideline** and if in doubt, try to find a similar existing code and style your code the same.
 
-All code should be in English. For indentation we are using 2 spaces. We do not wrap lines except when logically reasonable or when it greatly increases readability (we still wrap logically and not just at the end of the line).
+All code should be in English. Be verbose, always spell out all names. For indentation we are using 2 spaces. We do not wrap lines except when logically reasonable or when it greatly increases readability (we still wrap logically and not just at the end of the line).
 
 If you find in existing code anything you think should be improved for code style, please fix it and make a **separate** pull request for it, separate from any other code changes. It is much easier to review a pull request if it is only code style changes. And it is much harder to review a pull request if it is both code style and code itself changes. But do please do make pull requests for code style. Such contributions are a great way to get involved with the project and are an easy way to get accustomed to the code anyway. Make sure your pull request improves code style consistency though.
 
@@ -15,7 +15,7 @@ Similarly, CoffeeScript allows you to create objects just by indentation, which 
 
 For constant strings we are using single quotes (`'`) and for all user-exposed strings we are using double quotes (`"`). This makes easier to find which strings should be possibly translated. We are using double quotes where we need CoffeeScript string interpolation as well (which we prefer over string concatenation).
 
-We are trying to define clear APIs even internally. Private methods (methods not really designed to be called from outside) on objects should be prefixed with underscore (`_`). Fields are always seen as private and implementation detail (except for those originating from the database, of course) and without an underscore prefix. If you find a need to access private method or field directly, think about changing the API, by converting private method into public (and creating all necessary tests), or by defining a getter or setter for the field.
+We are trying to define clear APIs even internally. Private methods and fields (methods and fields not really designed to be accessed from outside) on objects should be prefixed with underscore (`_`). If you find a need to access private method or field directly, think about changing the API. Maybe subclassing, or by converting private method into public (and creating all necessary tests), or by defining a getter or setter for the field.
 
 One-sentence one-line comments do not have an ending dot. Multi-sentence or multi-line comments should have grammatically correct punctuation. TODO comments should be one-line only and formatted exactly as:
 
