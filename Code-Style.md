@@ -1,1 +1,24 @@
-TODO
+We are using young languages like [CoffeeScript](http://coffeescript.org/) and [Stylus](http://learnboost.github.io/stylus/) so best practices are not yet clearly established. Lint or similar tools which would help are not available as well. Still, we are trying to have a consistent code style to increase code readability. **Consistency is the main code style guideline** and if in doubt, try to find a similar existing code and style your code the same.
+
+If you find in existing code anything you think should be improved for code style, please fix it and make a **separate** pull request for it, separate from any other code changes. It is much easier to review a pull request if it is only code style changes. And it is much harder to review a pull request if it is both code style and code itself changes. But do please do make pull requests for code style. Such contributions are a great way to get involved with the project and are an easy way to get accustomed to the code anyway. Make sure your pull request improves code style consistency though.
+
+CoffeeScript
+------------
+
+For indentation we are using 2 spaces. Variables, functions, methods, fields are all in `lowerCamelCase` and classes in `UpperCamelCase`. `CONSTANTS_ARE_ALL_UPPER_CASE`. We always use `@` instead of `this`.
+
+CoffeeScript allows many parenthesis to not be used, but in practice this lead to many bugs in the past, so while we are trying to not use many parenthesis, if something is unclear to you how would be parsed, it might be to CoffeeScript as well, and use parenthesis. It is better to use parenthesis than to have a bug.
+
+Similarly, CoffeeScript allows you to create objects just by indentation, which we try to use as much as possible.
+
+For constant strings we are using single quotes (`'`) and for all user-exposed strings we are using double quotes (`"`). This makes easier to find which strings should be possibly translated. We are using double quotes where we need CoffeeScript string interpolation as well (which we prefer over string concatenation).
+
+Stylus
+------
+
+Templates
+---------
+
+Commit messages
+---------------
+
