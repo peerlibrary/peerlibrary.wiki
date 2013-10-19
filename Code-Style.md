@@ -13,6 +13,8 @@ Similarly, CoffeeScript allows you to create objects just by indentation, which 
 
 For constant strings we are using single quotes (`'`) and for all user-exposed strings we are using double quotes (`"`). This makes easier to find which strings should be possibly translated. We are using double quotes where we need CoffeeScript string interpolation as well (which we prefer over string concatenation).
 
+We are trying to define clear APIs even internally. Private methods (methods not really designed to be called from outside) on objects should be prefixed with underscore (`_`). Fields are always seen as private and implementation detail and without an underscore prefix. If you find a need to access private method or field directly, think about changing the API, by converting private method into public (and creating all necessary tests), or by defining a getter or setter for the field.
+
 Stylus
 ------
 
