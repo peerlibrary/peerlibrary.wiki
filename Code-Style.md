@@ -17,7 +17,7 @@ For constant strings we are using single quotes (`'`) and for all user-exposed s
 
 We are trying to define clear APIs even internally. Private methods (methods not really designed to be called from outside) on objects should be prefixed with underscore (`_`). Fields are always seen as private and implementation detail and without an underscore prefix. If you find a need to access private method or field directly, think about changing the API, by converting private method into public (and creating all necessary tests), or by defining a getter or setter for the field.
 
-One-sentence one-line comments do not have an ending dot. Multi-sentence or multi-line comments should have grammatically correct punctuation. TODO comments should be formatted exactly as:
+One-sentence one-line comments do not have an ending dot. Multi-sentence or multi-line comments should have grammatically correct punctuation. TODO comments should be one-line only and formatted exactly as:
 
 ```
 # TODO: Description of a TODO
