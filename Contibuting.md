@@ -1,1 +1,1 @@
-See contributing.md file
+See contributing.md file.
