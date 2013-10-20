@@ -28,6 +28,8 @@ Including leading spaces, `:` and space after `:`, so that they can be easily pa
 Stylus
 ------
 
+CSS class names are all in lower case with hyphens between words. We use pure Stylus style without braces (`{}`) and colons (`:`) otherwise used in CSS. We nest and reuse as possible.
+
 Templates
 ---------
 
