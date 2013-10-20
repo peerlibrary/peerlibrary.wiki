@@ -19,9 +19,7 @@ We are trying to define clear APIs even internally. Private methods and fields (
 
 One-sentence one-line comments do not have an ending dot. Multi-sentence or multi-line comments should have grammatically correct punctuation. TODO comments should be one-line only and formatted exactly as:
 
-```
-# TODO: Description of a TODO
-```
+    # TODO: Description of a TODO
 
 Including leading spaces, `:` and space after `:`, so that they can be easily parsed. The TODO description should adhere to the same rules as comments.
 
@@ -35,24 +33,19 @@ Templates
 
 Templates are written in HTML5 and [Handlebars](http://handlebarsjs.com/) extended with Meteor. We indent for everything, HTML nesting or Handlebars tags. We use double colons everywhere. `camelCase` for helpers. We do not put spaces after `{{` or before `}}`. So:
 
-```
-{{error}}
-{{#each publications}}
-  {{> publicationsItem}}
-{{/each}}
-```
+    {{error}}
+    {{#each publications}}
+      {{> publicationsItem}}
+    {{/each}}
 
 We document templates with inline comments and TODOs where we do use spaces to make them more readable:
 
-```
-{{! TODO: Description of a TODO }}
-{{! General comment }}
-{{!
-  Long comment with multiple lines.
-  Second line. Try to align them.
-}}
-```
+    {{! TODO: Description of a TODO }}
+    {{! General comment }}
+    {{!
+      Long comment with multiple lines.
+      Second line. Try to align them.
+    }}
 
 Commit messages
 ---------------
-
