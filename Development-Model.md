@@ -1,6 +1,7 @@
 PeerLibrary development model roughly follows [this git branching model](http://nvie.com/posts/a-successful-git-branching-model/). Additionally, even for project members with push access to the repository, we are using GitHub pull requests to achieve code review for any code pushed to the repository.
 
 Steps are as follows:
+
 1. Create a new branch for the modular change you will be making. All pull requests that encompass major units should contain the following components by the time they are merged: code, documentation (which may be just descriptive comments in code), and tests. We try to define and use internal (or even external) APIs as much as possible and always have in mind if you can abstract your code into API. Tests and documentation should be done accordingly.
 2. Make the change(s) in that branch on your local machine.
 3. Commit and push changes to the branch.
