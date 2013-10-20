@@ -1,6 +1,6 @@
 We are using young languages like [CoffeeScript](http://coffeescript.org/) and [Stylus](http://learnboost.github.io/stylus/) so best practices are not yet clearly established. Lint or similar tools which would help are not available as well. Still, we are trying to have a consistent code style to increase code readability. **Consistency is the main code style guideline** and if in doubt, try to find a similar existing code and style your code the same.
 
-All code should be in English. Be verbose, always spell out all names. For indentation we are using 2 spaces. We do not wrap lines except when logically reasonable or when it greatly increases readability (we still wrap logically and not just at the end of the line).
+All code should be in English. Be verbose, always spell out all names. For indentation we are using 2 spaces. We do not wrap lines except when logically reasonable or when it greatly increases readability (we still wrap logically and not just at the end of the line). No trailing whitespace.
 
 If you find in existing code anything you think should be improved for code style, please fix it and make a **separate** pull request for it, separate from any other code changes. It is much easier to review a pull request if it is only code style changes. And it is much harder to review a pull request if it is both code style and code itself changes. But do please do make pull requests for code style. Such contributions are a great way to get involved with the project and are an easy way to get accustomed to the code anyway. Make sure your pull request improves code style consistency though.
 
@@ -22,6 +22,10 @@ One-sentence one-line comments do not have an ending dot. Multi-sentence or mult
     # TODO: Description of a TODO
 
 Including leading spaces, `:` and space after `:`, so that they can be easily parsed. The TODO description should adhere to the same rules as comments.
+
+Never set variables to `undefined`, instead, use `null`.
+
+All errors that are thrown or passed to callbacks should all be instances of `Error`. They should not be instances of `Meteor.Error` unless they are errors meant to go over the wire via DDP. That is, only use a `Meteor.Error` to specifically tell the client something, not to indicate a programming error or an unexpected condition in common code.
 
 Stylus
 ------
@@ -50,7 +54,7 @@ We document templates with inline comments and TODOs where we do use spaces to m
 Commit messages
 ---------------
 
-Commit messages should be descriptive and full sentences. If possible, they should reference relevant tickets (by appending something like `See #123`) or even close them (`Fixes #123`). GitHub recognizes that. If longer commit messages is suitable (which is always a good think), first one line summary should be made, followed by an empty line, followed by a multi-line message:
+Commit messages should be descriptive and full sentences. If possible, they should reference relevant tickets (by appending something like `See #123`) or even close them (`Fixes #123`). GitHub recognizes that. If longer commit message is suitable (which is always a good think), first one line summary should be made (50 characters is a soft limit), followed by an empty line, followed by a multi-line message:
 
     Added artificially lowering of the height in IE. Fixes #123
     
