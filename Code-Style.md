@@ -31,7 +31,7 @@ CSS class names are all in lower case with hyphens between words. We use pure St
 Templates
 ---------
 
-Templates are written in HTML5 and [Handlebars](http://handlebarsjs.com/) extended with Meteor. We indent for everything, HTML nesting or Handlebars tags. We use double colons everywhere. `camelCase` for helpers. We do not put spaces after `{{` or before `}}`. So:
+Templates are written in HTML5 and [Handlebars](http://handlebarsjs.com/) extended with Meteor. We try to still write HTML tags as XHTML, self-closing tags (`<br />`) and nesting them correctly, defining boolean attributes as `attribute="attribute"`. We indent for everything, HTML nesting or Handlebars tags. We use double colons everywhere. `camelCase` for helpers. We do not put spaces after `{{` or before `}}`. So:
 
     {{error}}
     {{#each publications}}
