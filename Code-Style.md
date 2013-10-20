@@ -52,7 +52,7 @@ Commit messages
 
 Commit messages should be descriptive and full sentences. If possible, they should reference relevant tickets (by appending something like `See #123`) or even close them (`Fixes #123`). GitHub recognizes that. If longer commit messages is suitable (which is always a good think), first one line summary should be made, followed by an empty line, followed by a multi-line message:
 
-    Fixes the issue with IE and user location. See #123
+    Fixed the issue with IE and user location. Fixes #123
     
     In IE there is a problem when rendering when user is located
     higher than 2000m. By artificially lowering the height rendering
