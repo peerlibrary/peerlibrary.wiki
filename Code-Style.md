@@ -28,10 +28,30 @@ Including leading spaces, `:` and space after `:`, so that they can be easily pa
 Stylus
 ------
 
-CSS class names are all in lower case with hyphens between words. We use pure Stylus style without braces (`{}`) and colons (`:`) otherwise used in CSS. We nest and reuse as possible.
+CSS class names are all in lower case with hyphens between words. We use pure Stylus style without braces (`{}`) and colons (`:`) otherwise used in CSS. We nest and reuse as possible. If needed, we use double quotes (`"`).
 
 Templates
 ---------
+
+Templates are written in HTML5 and [Handlebars](http://handlebarsjs.com/) extended with Meteor. We indent for everything, HTML nesting or Handlebars tags. We use double colons everywhere. `camelCase` for helpers. We do not put spaces after `{{` or before `}}`. So:
+
+```
+{{error}}
+{{#each publications}}
+  {{> publicationsItem}}
+{{/each}}
+```
+
+We document templates with inline comments and TODOs where we do use spaces to make them more readable:
+
+```
+{{! TODO: Description of a TODO }}
+{{! General comment }}
+{{!
+  Long comment with multiple lines.
+  Second line. Try to align them.
+}}
+```
 
 Commit messages
 ---------------
