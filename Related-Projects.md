@@ -1,4 +1,5 @@
 [Hypothes.is](http://hypothes.is/)
+----------------------------------
 
 Hypothes.is will be an open platform for the collaborative evaluation of knowledge. It will combine sentence-level critique with community peer-review. It is building upon [Annotator](http://okfnlabs.org/annotator/). It is written in [CoffeeScript](http://coffeescript.org/) and [Pyramid](http://www.pylonsproject.org/). [Source code](https://github.com/hypothesis).
 
