@@ -12,6 +12,13 @@ The Annotator is an open-source JavaScript library and tool that can be added to
 
 **Collaboration:** Annotator is used as a basis for [Hypothes.is](http://hypothes.is/). The best would be to federate annotations through [open annotation standard](http://www.openannotation.org). We can reuse/share code.
 
+[Open Annotation Standard](http://www.openannotation.org/)
+----------------------------------------------------------
+
+Open Annotation Data Model & Ontology specifies an interoperable framework for creating associations between related resources, annotations. [Specification](http://www.openannotation.org/spec/core/).
+
+**Collaboration:** Use the data model to be interoperable with other platforms. Get involved with Open Annotation community.
+
 [ShareLaTeX](https://www.sharelatex.com/)
 -----------------------------------------
 
