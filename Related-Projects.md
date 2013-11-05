@@ -1,7 +1,7 @@
 [Hypothes.is](http://hypothes.is/)
 ----------------------------------
 
-Hypothes.is will be an open platform for the collaborative evaluation of knowledge. It will combine sentence-level critique with community peer-review. It is building upon [Annotator](http://okfnlabs.org/annotator/). It is written in [CoffeeScript](http://coffeescript.org/) and [Pyramid](http://www.pylonsproject.org/). [Source code](https://github.com/hypothesis).
+Hypothes.is will be an open platform for the collaborative evaluation of knowledge. It will combine sentence-level critique with community peer-review. It is building upon [Annotator](http://okfnlabs.org/annotator/). It is written in [Python](http://python.org/), [CoffeeScript](http://coffeescript.org/) and [Pyramid](http://www.pylonsproject.org/). [Source code](https://github.com/hypothesis).
 
 **Collaboration:** The best would be to federate annotations through [open annotation standard](http://www.openannotation.org). We could probably also reuse/share code.
 
