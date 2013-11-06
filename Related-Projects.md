@@ -10,7 +10,7 @@ Hypothes.is will be an open platform for the collaborative evaluation of knowled
 
 The Annotator is an open-source JavaScript library and tool that can be added to any webpage to make it annotatable. [AnnotateIt](http://annotateit.org/) is a cloud service using this library. You can use it to provide annotation on your page or load it to annotate any web page. It is written in [CoffeeScript](http://coffeescript.org/) and [Node.js](nodejs.org). [Source code](https://github.com/okfn/annotator).
 
-**Collaboration:** Annotator is used as a basis for [Hypothes.is](Related-Projects#hypothesis) so main ideas for collaboration are there. We can still reuse/share code (technology stack is closer to ours).
+**Collaboration:** Annotator is used as a basis for [Hypothes.is](Related-Projects#hypothesis) so main ideas for collaboration are there. We can still reuse/share code (technology stack is close to ours).
 
 [Open Annotation Standard](http://www.openannotation.org/)
 ----------------------------------------------------------
