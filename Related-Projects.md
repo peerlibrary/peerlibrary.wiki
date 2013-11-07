@@ -156,3 +156,7 @@ To be added:
 [PubMed Commons](http://www.ncbi.nlm.nih.gov/pubmedcommons)
 
 [Publons](https://publons.com/)
+
+[Zotero](http://www.zotero.org/)
+
+[Google Scholar](scholar.google.com)
