@@ -32,3 +32,127 @@ Online LaTeX editor for collaborative editing.
 Online Collaborative LaTeX Editor. [Developer documentation](https://www.writelatex.com/devs).
 
 **Collaboration:** We could integrate so that their users can open rendered final papers in PeerLibrary. [#158](https://github.com/peerlibrary/peerlibrary/issues/158)
+
+***
+
+To be added:
+
+[nb](http://nb.mit.edu/welcome)
+
+[GrowUp](http://vimeo.com/27498340)
+
+[figshare](http://figshare.com/)
+
+[Scholarpedia](http://www.scholarpedia.org/article/Main_Page)
+
+[PaperRater](http://www.paperrater.org/)
+
+[Discourse](http://www.discourse.org/)
+
+[Disqus](https://disqus.com/)
+
+[reddit](http://www.reddit.com/)
+
+[Mendeley](http://www.mendeley.com/), [resources](http://resources.mendeley.com/)
+
+[Linked Data](http://linkeddata.org/)
+
+[Digress.it](http://digress.it/)
+
+[Reflect](http://engage.cs.washington.edu/reflect/)
+
+[Journal Lab](http://www.journallab.org/)
+
+[Scribd](http://www.scribd.com/)
+
+[citeulike](http://www.citeulike.org/)
+
+[Episciences](http://episciences.org/)
+
+[Annotum](http://annotum.org/)
+
+[PubPeer](https://pubpeer.com/)
+
+[altmetrics](http://altmetrics.org/), [manifesto](http://altmetrics.org/manifesto/)
+
+[Rap Genius](http://rapgenius.com/)
+
+[SelectedPapers](https://selectedpapers.net/)
+
+[MyScienceWork](http://www.mysciencework.com/)
+
+[ISSUU](http://issuu.com/)
+
+[Open Science Framework](https://openscienceframework.org/)
+
+[JournalFire](http://journalfire.com/)
+
+[OpinionSpace](http://opinion.berkeley.edu/)
+
+[Altmetric](http://www.altmetric.com/)
+
+[EasyChar](http://www.easychair.org/)
+
+[Casetext](https://casetext.com/)
+
+[Public Knowledge Project](http:/pkp.sfu.ca/)
+
+[ReadCube](http://www.readcube.com/)
+
+[Papers](http://www.papersapp.com/)
+
+[co-ment](http://www.co-ment.com)
+
+[Editorially](https://editorially.com)
+
+[Xanadu](http://xanadu.com/)
+
+[Authorea](https://www.authorea.com/)
+
+[African Human Rights Case Law Analyser](http://dev.ihrda.org/)
+
+[ECHR CaseLaw Collection](http://echr.ketse.com/)
+
+[diigo](https://www.diigo.com/)
+
+[Academia.edu](http://www.academia.edu/)
+
+[Free Law Project](http://freelawproject.org/)
+
+[DocumentCloud](https://www.documentcloud.org/home)
+
+[Draft](https://draftin.com/)
+
+[ResearchGate](http://www.researchgate.net/)
+
+[SciRate](https://scirate3.herokuapp.com/)
+
+[Fidus Writer](http://fiduswriter.org/)
+
+[FreeFullPDF](http://www.freefullpdf.com/)
+
+[ImpactStory](http://impactstory.org/)
+
+[Neuro-Cloud](http://www.neuro-cloud.net/)
+
+[Schollit](http://www.schollit.com/)
+
+[eLife Lens](http://lens.elifesciences.org/)
+
+[PaperCritic](http://www.papercritic.com/)
+
+[Cyberleninka](http://cyberleninka.ru/)
+
+[Pubget](http://pubget.com/)
+
+[Sparrho](http://www.sparrho.com/)
+
+[colwiz](http://www.colwiz.com/)
+
+[Utopia Docs](http://utopiadocs.com/)
+
+[crossref](http://www.crossref.org/)
+
+[PubMed Commons](http://www.ncbi.nlm.nih.gov/pubmedcommons)
+
+[Publons](https://publons.com/)
