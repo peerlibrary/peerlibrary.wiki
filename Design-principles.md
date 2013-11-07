@@ -1,0 +1,2 @@
+* Undo. Users should feel empowered to try (experience, experiment) new things without having to worry to break anything.
+* Copy&paste. Everything should be copy-pastable. From and to inside and outside of PeerLibrary.
