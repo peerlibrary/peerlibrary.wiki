@@ -160,3 +160,7 @@ To be added:
 [Zotero](http://www.zotero.org/)
 
 [Google Scholar](scholar.google.com)
+
+[DataCite](http://www.datacite.org/)
+
+[Dryad](http://datadryad.org/)
