@@ -164,3 +164,5 @@ To be added:
 [DataCite](http://www.datacite.org/)
 
 [Dryad](http://datadryad.org/)
+
+[perma.cc](http://perma.cc/)
