@@ -22,7 +22,7 @@ It does not matter how you contribute, just that you contribute. Everyone can co
 
 If it is fun, it is good. Of course, just to the limits of freedoms of others.
 
-We are organized in a non-hierarchical community where common decisions are made consensually through constructive debate and arguments, but where in the case of equivalent arguments, we favor arguments of those who are more [actively participating](https://github.com/peerlibrary/peerlibrary/blob/master/CONTRIBUTING.md) in PeerLibrary. Of course, those should pay attention to not overuse this favoring carelessly because the dissatisfied can in any moment [decide not to participate anymore](http://producingoss.com/en/social-infrastructure.html#forkability). That way, the whole project would be at loss.
+We are organized in a non-hierarchical community where common decisions are made consensually through constructive debate and arguments, but where in the case of equivalent arguments, we favor arguments of those who are more actively participating in PeerLibrary. Of course, those should pay attention to not overuse this favoring carelessly because the dissatisfied can in any moment [decide not to participate anymore](http://producingoss.com/en/social-infrastructure.html#forkability). That way, the whole project would be at loss.
 
 We quarrel only when we think that a particular solution is better for PeerLibrary than the other; after an argument-based discussion we accept the better solution without any personal grudges. It is not important who's proposal was chosen/not chosen, because the solution belongs to the project, not the individual. Furthermore, if somebody does not like the proposal, this does not mean that the proposer is not liked as well. Proposer is not his or her proposal.
 
