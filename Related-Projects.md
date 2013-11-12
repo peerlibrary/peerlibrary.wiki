@@ -24,6 +24,8 @@ Open Annotation Data Model & Ontology specifies an interoperable framework for c
 [SelectedPapers](http://selectedpapers.net/)
 --------------------------------------------
 
+Uses hashtag `#spnetwork` and publication ID prefixes `arXiv:`, `PMID:` and `doi:`. It uses [more hashtags](http://docs.selectedpapers.net/hashtags.html) to provide categorization, recommendations and peer review.
+
 [Paper](http://www.frontiersin.org/Computational_Neuroscience/10.3389/fncom.2012.00001/abstract), blog [1](http://johncarlosbaez.wordpress.com/2013/06/07/the-selected-papers-network-part-1/), [2](https://johncarlosbaez.wordpress.com/2013/06/14/the-selected-papers-network-part-2/), [3](https://johncarlosbaez.wordpress.com/2013/07/12/the-selected-papers-network-part-3/), [4](https://johncarlosbaez.wordpress.com/2013/07/29/the-selected-papers-network-part-4/).
 
 **Good ideas:** Collecting annotations and comments from social networks so that discussions can happen there as well and still be attached to the publications. Pro-actively using social networks to broadcast your interactions with publications, so that your interactions are not locked into the site and available only to users of the site, but to people outside as well.
