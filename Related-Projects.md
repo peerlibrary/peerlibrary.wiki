@@ -14,6 +14,8 @@ The Annotator is an open-source JavaScript library and tool that can be added to
 
 **Collaboration:** Annotator is used as a basis for [Hypothes.is](Related-Projects#hypothesis) so main ideas for collaboration are there. We can still reuse/share code (technology stack is close to ours).
 
+**Good ideas:** [Plugin architecture](https://github.com/okfn/annotator#writing-plugins) to easy extend annotator.
+
 [Open Annotation Standard](http://www.openannotation.org/)
 ----------------------------------------------------------
 
