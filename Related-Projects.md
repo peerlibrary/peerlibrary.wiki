@@ -33,7 +33,7 @@ Federation protocol for discussion of scientific papers through social networks 
 [nb](http://nb.mit.edu/)
 ------------------------
 
-[Paper](http://people.csail.mit.edu/karger/Papers/nb.pdf).
+Written in [Python](http://python.org/) and [Django](https://www.djangoproject.com/). [Paper](http://people.csail.mit.edu/karger/Papers/nb.pdf). [Source code](https://github.com/nbproject/nbproject).
 
 [ShareLaTeX](https://www.sharelatex.com/)
 -----------------------------------------
