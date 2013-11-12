@@ -39,6 +39,15 @@ Federation protocol for discussion of scientific papers through social networks 
 
 Written in [Python](http://python.org/) and [Django](https://www.djangoproject.com/). [Paper](http://people.csail.mit.edu/karger/Papers/nb.pdf). [Source code](https://github.com/nbproject/nbproject).
 
+[KnowNodes](http://www.knownodes.com/)
+--------------------------------------
+
+KnowNodes is a decentralized way for groups of people with different needs to organize their knowledge and actions in an open way. It allows users to define relations between arbitrary web resources. By defining such relations, they create bi-directional and annotated link between those resources. It is written in [CoffeeScript](http://coffeescript.org/) and [Node.js](nodejs.org). [Source code](https://github.com/CyberCRI/KnowNodes).
+
+**Collaboration:** Because our annotations will be able to link to external resources as well, together with commentary of this link, we could provide an integrated interface for KnowNodes as a special type of annotation for this purpose, federating data.
+
+**Good ideas:** All content is licensed under CC-0 which really makes sharing, use, reuse and remix easy. Attribution requirement of other CC licenses really creates a problem when you have many sources of data combined in one page, which happens with annotations.
+
 [ShareLaTeX](https://www.sharelatex.com/)
 -----------------------------------------
 
