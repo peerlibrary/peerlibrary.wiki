@@ -21,6 +21,16 @@ Open Annotation Data Model & Ontology specifies an interoperable framework for c
 
 **Collaboration:** Use the data model to be interoperable with other platforms. Get involved with Open Annotation community.
 
+[SelectedPapers](http://selectedpapers.net/)
+--------------------------------------------
+
+[Paper](http://www.frontiersin.org/Computational_Neuroscience/10.3389/fncom.2012.00001/abstract), blog [1](http://johncarlosbaez.wordpress.com/2013/06/07/the-selected-papers-network-part-1/), [2](https://johncarlosbaez.wordpress.com/2013/06/14/the-selected-papers-network-part-2/), [3](https://johncarlosbaez.wordpress.com/2013/07/12/the-selected-papers-network-part-3/), [4](https://johncarlosbaez.wordpress.com/2013/07/29/the-selected-papers-network-part-4/).
+
+[nb](http://nb.mit.edu/)
+------------------------
+
+[Paper](http://people.csail.mit.edu/karger/Papers/nb.pdf).
+
 [ShareLaTeX](https://www.sharelatex.com/)
 -----------------------------------------
 
@@ -38,8 +48,6 @@ Online Collaborative LaTeX Editor. [Developer documentation](https://www.writela
 ***
 
 To be added:
-
-[nb](http://nb.mit.edu/welcome)
 
 [GrowUp](http://vimeo.com/27498340)
 
@@ -78,8 +86,6 @@ To be added:
 [altmetrics](http://altmetrics.org/), [manifesto](http://altmetrics.org/manifesto/)
 
 [Rap Genius](http://rapgenius.com/)
-
-[SelectedPapers](https://selectedpapers.net/)
 
 [MyScienceWork](http://www.mysciencework.com/)
 
