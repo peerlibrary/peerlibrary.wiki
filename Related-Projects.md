@@ -1,3 +1,5 @@
+_Please add any related projects you might know about, or update and contribute to this list, tell us what you find good and bad and what should we learn from other projects._
+
 [Hypothes.is](http://hypothes.is/)
 ----------------------------------
 
