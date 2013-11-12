@@ -1,4 +1,4 @@
-_Please feel free add any related projects you might know about, or update and contribute to the list. Tell us what you find good and bad and what should we learn from other projects. Have we missed something? Have we been too cursory? Is our information about a project obsolete?_
+_Please feel free to add any related projects you might know about, or update and contribute to the list. Tell us what you find good and bad and what should we learn from other projects. Have we missed something? Have we been too cursory? Is our information about a project obsolete?_
 
 [Hypothes.is](http://hypothes.is/)
 ----------------------------------
