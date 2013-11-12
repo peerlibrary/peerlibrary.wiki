@@ -26,6 +26,8 @@ Open Annotation Data Model & Ontology specifies an interoperable framework for c
 
 [Paper](http://www.frontiersin.org/Computational_Neuroscience/10.3389/fncom.2012.00001/abstract), blog [1](http://johncarlosbaez.wordpress.com/2013/06/07/the-selected-papers-network-part-1/), [2](https://johncarlosbaez.wordpress.com/2013/06/14/the-selected-papers-network-part-2/), [3](https://johncarlosbaez.wordpress.com/2013/07/12/the-selected-papers-network-part-3/), [4](https://johncarlosbaez.wordpress.com/2013/07/29/the-selected-papers-network-part-4/).
 
+**Good ideas:** Collecting annotations and comments from social networks so that discussions can happen there as well and still be attached to the publications.
+
 [nb](http://nb.mit.edu/)
 ------------------------
 
