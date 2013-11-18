@@ -46,7 +46,7 @@ KnowNodes is a decentralized way for groups of people with different needs to or
 
 **Collaboration:** Because our annotations will be able to link to external resources as well, together with commentary of this link, we could provide an integrated interface for KnowNodes as a special type of annotation for this purpose, federating data.
 
-**Good ideas:** All content is licensed under CC-0 which really makes sharing, use, reuse and remix easy. Attribution requirement of other CC licenses really creates a problem when you have many sources of data combined in one page, which happens with annotations.
+**Good ideas:** All content is licensed under [CC-0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain dedication) which really makes sharing, use, reuse and remix easy. Attribution requirement of other CC licenses really creates a problem when you have many sources of data combined in one page, which happens with annotations.
 
 [ShareLaTeX](https://www.sharelatex.com/)
 -----------------------------------------
