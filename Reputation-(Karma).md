@@ -39,7 +39,7 @@ Actions
 * Marking pages in the PDF as image-only which should be OCRed. (Is this just a special case of tagging?)
 * Marking pages in the PDF as badly OCRed. (Is this just a special case of tagging?)
 * Editing a text layer of a PDF (fixing badly OCRed pages).
-* When having multiple PDFs for the same publication, deciding which one is the best to use.
+* When having multiple PDFs or formats for the same publication, deciding which one is the best to use.
 * Adding additional URLs where PDF or other formats for that given publication can be obtained.
 * Processing the crawled publications. [#169](https://github.com/peerlibrary/peerlibrary/issues/169)
 
