@@ -30,8 +30,10 @@ We critically point out each other's mistakes so that everybody can learn and im
 
 Users should feel empowered to experiment without having to worry about breaking anything. Providing undo functionality everywhere in PeerLibrary allows that.
 
-Everything should be copy-pastable. From outside into PeerLibrary, from PeerLibrary out, and within PeerLibrary. Copying and sharing are the heart of creation.
+Everything should be copy-pastable. From outside into PeerLibrary, from PeerLibrary out, and within PeerLibrary. Copying and sharing are the heart of learning, creation, and spreading of knowledge.
 
 Our desire is that the project will be used in ways we cannot even imagine today, that it will have its own life, grow by itself, and be simply cool.
 
-Finally, if PeerLibrary ever becomes an old institution trying to preserve its past, overlooking new ideas that only the future generations can see, we should let it die and allow new projects to flourish, for the sake of our own principles and the benefit of all beings.
+If PeerLibrary ever becomes an old institution trying to preserve its past, overlooking new ideas that only the future generations can see, we should let it die and allow new projects to flourish, for the sake of our own principles and the benefit of everyone.
+
+In our essence, we are kind and reasonable, without any hidden agendas.
