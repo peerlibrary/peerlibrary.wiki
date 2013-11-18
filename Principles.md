@@ -36,4 +36,8 @@ Our desire is that the project will be used in ways we cannot even imagine today
 
 If PeerLibrary ever becomes an old institution trying to preserve its past, overlooking new ideas that only the future generations can see, we should let it die and allow new projects to flourish, for the sake of our own principles and the benefit of everyone.
 
+To prevent high losses if PeerLibrary dies for any reason, we should proactively work on decentralizing everything created, cooperating with existing projects and actively encouraging creation of new projects.
+
+We should never be ashamed to integrate good ideas into PeerLibrary and we should be proud when somebody reuses and idea found in PeerLibrary.
+
 In our essence, we are kind and reasonable, without any hidden agendas.
