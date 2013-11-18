@@ -35,7 +35,7 @@ Actions
 * Duplicate entity resolution (so some publications or persons can be one and same person), merging entities, deciding which entity stays as primary and which are merged into.
 * Linking authenticated users to automatically made persons. (Already covered by entity resolution?)
 * Linking persons to the publication as an author. (Or is this already covered by metadata changes?)
-* Markin pages in the PDF as hidden by default (for pages which are not the publication content but where attached to PDF in the process of PDF creation). (Is this just a special case of tagging?)
+* Marking pages in the PDF as hidden by default (for pages which are not the publication content but where attached to PDF in the process of PDF creation). (Is this just a special case of tagging?)
 * Marking pages in the PDF as image-only which should be OCRed. (Is this just a special case of tagging?)
 * Marking pages in the PDF as badly OCRed. (Is this just a special case of tagging?)
 * Editing a text layer of a PDF (fixing badly OCRed pages).
