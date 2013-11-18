@@ -1,9 +1,17 @@
-TODO
+By their activity on PeerLibrary users gain or loose site reputation (not to be confused with their academic/scientific reputation). Site reputation is measured in karma points. Based on how much karma points you have, you can do various things with PeerLibrary operation and content. The goal is that all aspects of operation and content can be expressed through those privileges and that any user can potentially achieve those privileges. The privileges are not really privileges, but more a mark of graduation for specific aspects of the site. The idea is that through gaining reputation user learns how to operate PeerLibrary and work with content, while at the same time gain trust and understanding of the whole community, and community's perception of what is positive and negative, what should be encouraged and discouraged. While gained privileges allow you to interact with PeerLibrary in new ways, it is the community itself which gives you (peer) feedback and evaluates your interactions.
 
-***
+_"Karma points" is a working name, feel free to propose a better name, but we would like it to be different than reputation points so that it is not confused with academic/scientific reputation._
 
-* user gets 500 points if validates the e-mail address
-* user gets 100 points for each external authentication or other service it links the account to
+All this is loosely based on Stack Overflow [reputation](http://meta.stackoverflow.com/help/whats-reputation) and [privileges](http://stackoverflow.com/help/privileges?tab=all), so feel free to raise concerns if some good feature there is missing here, or that we might improve something further.
+
+Miscellaneous
+-------------
+
+* User gets 500 karma points if validates the e-mail address.
+* User gets 100 karma points for each external authentication or other service it links the account to.
+
+
+
 * user can help process the crawl queue [#169](https://github.com/peerlibrary/peerlibrary/issues/169)
 * user can process duplicate entity resolution queue (so some publications or persons can be one and same person), merges entities, decide which entity stays as primary and which are merged into
 * user can propose entities for merging
