@@ -26,7 +26,7 @@ There are two ways on how the community provides a feedback on actions:
 * with bidding on actions pending execution in moderation queues
 * through widgets around the site providing feedback (for example, upvoting or downvoting of annotations)
 
-TODO: How does one gain or loose reputation (karma points) based on community feedback? The idea is that reputation is lost only if it is misused. Otherwise it slowly builds up through actions. More complex actions one successfully proposes, more karma points he or she gains.
+TODO: How does one gain or loose reputation (karma points) based on community feedback? The idea is that reputation is lost only if it is misused. Otherwise it slowly builds up through actions. More complex actions one successfully proposes, more karma points he or she gains. Multiple users can bid together on a complex action even if none of them have enough points individually and thus gain more reputation. Or, a user might already have enough karma points so he or she can operate independently.
 
 Actions
 -------
