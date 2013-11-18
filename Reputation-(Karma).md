@@ -26,7 +26,7 @@ There are two ways on how the community provides a feedback on actions:
 * with bidding on actions pending execution in moderation queues
 * through widgets around the site providing feedback (for example, upvoting or downvoting of annotations)
 
-TODO: How does one gain or loose reputation (karma points) based on community feedback? The idea is that reputation is lost only if it is misused. Otherwise it slowly builds up through actions. More complex actions one successfully proposes, more reputation he or she gains.
+TODO: How does one gain or loose reputation (karma points) based on community feedback? The idea is that reputation is lost only if it is misused. Otherwise it slowly builds up through actions. More complex actions one successfully proposes, more karma points he or she gains.
 
 Actions
 -------
@@ -46,6 +46,8 @@ Actions
 * When having multiple PDFs or formats for the same publication, deciding which one is the best to use.
 * Adding additional URLs where PDF or other formats for that given publication can be obtained.
 * Processing the crawled publications. [#169](https://github.com/peerlibrary/peerlibrary/issues/169)
+
+TODO: Is providing feedback on other users' actions action as well? Can anybody provide feedback on any action or are some karma points needed?
 
 Miscellaneous
 -------------
