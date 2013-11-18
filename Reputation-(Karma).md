@@ -53,7 +53,8 @@ List
 * user can make a public annotation
 * user can make a public highlight
 
-### Miscellaneous ###
+Miscellaneous
+-------------
 
 * User gets 500 karma points if validates the e-mail address.
 * User gets 100 karma points for each external authentication or other service it links the account to.
