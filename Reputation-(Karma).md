@@ -18,7 +18,7 @@ Each action has two levels of karma points:
 * an execution level, when an user can directly execute the action, without having to consult anybody else in the community
 * a user maximum, a maximum amount of karma points any user can bid for a given action
 
-The second limit allows actions which always require multiple users to agree on it.
+The second limit allows actions which always require multiple users to agree on them.
 
 For example, annotating can have execution level low and user maximum equal. Anybody can propose a merge, but wrong execution costs (reversing is hard), so a high execution level is suitable. On the other hand, reversing of a user ban from the site is technically relatively easy, but social consequences can be high. Thus, multiple users might be required to always bid.
 
