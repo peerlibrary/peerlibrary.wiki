@@ -10,7 +10,7 @@ Technology should be as easy to use as it is necessary for good and non-stressfu
 
 If technology can do something by itself, it should do it. That's why we have it. Even if it means that the expert occasionally has to deal with routine tasks to bring technology to such a level.
 
-Technology should be used to help improve the quality of life for all and create beauty in harmony with nature.
+Technology should be used to help improve the quality of life for all and enhance the beauty and harmony of the nature.
 
 We are not satisfied with [mediocrity](http://ardalis.com/Principles,-Patterns,-and-Practices-of-Mediocre-Programming), we want only the best code, products, and results.
 
