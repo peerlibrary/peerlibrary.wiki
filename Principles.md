@@ -18,7 +18,7 @@ PeerLibrary is for everybody. The experienced should help the less experienced w
 
 It does not matter who you are, what wavelength of light your skin reflects, what genitalia you were born with, what gender you perform, what arbitrary polygon you were born/live in, or how large is any number in your bank's database. It is important that you are open, tolerant, and want to contribute to PeerLibrary somehow.
 
-It does not matter how you contribute. Everyone can contribute in their own way.
+It does not matter how you contribute. Everyone can contribute in their own way. In a constructive and helpful manner.
 
 If it is fun, it is good. Of course, just to the limits of freedoms of others.
 
