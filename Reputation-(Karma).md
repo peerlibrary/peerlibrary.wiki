@@ -22,7 +22,11 @@ The second limit allows actions which always require multiple users to agree on 
 
 For example, annotating can have execution level low and user maximum equal. Anybody can propose a merge, but wrong execution costs (reversing is hard), so a high execution level is suitable. On the other hand, reversing of a user ban from the site is technically relatively easy, but social consequences can be high. Thus, multiple users might be required to always bid.
 
-TODO: How does the community provide a feedback to proposed or even already executed actions? How does one gain or loose reputation (karma points)? The idea is that reputation is lost only if it is misused. Otherwise it slowly builds up through actions. More complex actions one successfully proposes, more reputation he or she gains.
+There are two ways on how the community provides a feedback to actions:
+* with bidding through moderation queues for actions pending execution
+* through widgets around the site providing feedback (for example, upvoting or downvoting of annotations)
+
+TODO: How does one gain or loose reputation (karma points) based on community feedback? The idea is that reputation is lost only if it is misused. Otherwise it slowly builds up through actions. More complex actions one successfully proposes, more reputation he or she gains.
 
 Actions
 -------
