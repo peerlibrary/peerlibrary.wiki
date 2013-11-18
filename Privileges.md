@@ -20,5 +20,7 @@ TODO
 * user can propose text PDF edit layer changes
 * when having multiple PDFs for the same publication, decide which one is the best to use
 * user can propose/add additional URLs where PDF or other formats for that given publication can be obtained
+* user can make a public annotation
+* user can make a public highlight
 
 Idea: We might not ever allow direct changes, but always that you propose and somebody else have to confirm. Maybe other users could stake their karma points onto change and when enough points are collected, change go into the effect.
