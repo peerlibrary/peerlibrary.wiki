@@ -34,7 +34,7 @@ The interface for this should be of course very simple, but in the background we
 List
 ----
 
-* user can help process the crawl queue [#169](https://github.com/peerlibrary/peerlibrary/issues/169)
+* Processing the crawl queue [#169](https://github.com/peerlibrary/peerlibrary/issues/169)
 * user can process duplicate entity resolution queue (so some publications or persons can be one and same person), merges entities, decide which entity stays as primary and which are merged into
 * user can propose entities for merging
 * user can propose changes to metadata
