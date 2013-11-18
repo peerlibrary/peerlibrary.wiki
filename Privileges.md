@@ -3,7 +3,7 @@ TODO
 ***
 
 * user gets 500 points if validates the e-mail address
-* user gets 100 points for each external service it links to
+* user gets 100 points for each external authentication or other service it links the account to
 * user can help process the crawl queue [#169](https://github.com/peerlibrary/peerlibrary/issues/169)
 * user can process duplicate entity resolution queue (so some publications or persons can be one and same person), merges entities, decide which entity stays as primary and which are merged into
 * user can propose entities for merging
