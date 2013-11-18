@@ -4,13 +4,13 @@ _"Karma points" is a working name, feel free to propose a better name, but we wo
 
 All this is loosely based on Stack Overflow [reputation](http://meta.stackoverflow.com/help/whats-reputation) and [privileges](http://stackoverflow.com/help/privileges?tab=all), so feel free to raise concerns if some good feature there is missing here, or that we might do something differently.
 
-Miscellaneous
--------------
+Workflow
+--------
 
-* User gets 500 karma points if validates the e-mail address.
-* User gets 100 karma points for each external authentication or other service it links the account to.
+Idea: We might not ever allow direct changes, but always that you propose and somebody else have to confirm. Maybe other users could stake their karma points onto change and when enough points are collected, change go into the effect.
 
-
+Privileges
+----------
 
 * user can help process the crawl queue [#169](https://github.com/peerlibrary/peerlibrary/issues/169)
 * user can process duplicate entity resolution queue (so some publications or persons can be one and same person), merges entities, decide which entity stays as primary and which are merged into
@@ -31,4 +31,8 @@ Miscellaneous
 * user can make a public annotation
 * user can make a public highlight
 
-Idea: We might not ever allow direct changes, but always that you propose and somebody else have to confirm. Maybe other users could stake their karma points onto change and when enough points are collected, change go into the effect.
+Miscellaneous
+-------------
+
+* User gets 500 karma points if validates the e-mail address.
+* User gets 100 karma points for each external authentication or other service it links the account to.
