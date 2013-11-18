@@ -1,10 +1,10 @@
 We believe that free access to knowledge and information is a fundamental right and good which we must nurture and encourage. For this, [open access](https://en.wikipedia.org/wiki/Open_access) is required.
 
-Freedom of tolerant speech, expression, and sharing of knowledge is everyone's right. Therefore, we understand the necessity of [uncensored and privacy-preserving](https://www.torproject.org/about/torusers.html.en) access to knowledge.
+Freedom of tolerant speech, expression, and sharing of knowledge and information is everyone's right. Therefore, we understand the necessity of [uncensored and privacy-preserving](https://www.torproject.org/about/torusers.html.en) access or sharing to knowledge and information.
 
-Moreover, we believe in radically transparent governance, with free access to information about operation, planning, and findings obtained while developing PeerLibrary. Everyone can see [how PeerLibrary development](https://github.com/peerlibrary/peerlibrary) and operation progresses and check the code.
+Moreover, we believe in radically transparent governance and development, with free access to information about operation, planning, and findings obtained while developing PeerLibrary. Everyone can see [how PeerLibrary development](https://github.com/peerlibrary/peerlibrary) and operation progresses and check the code.
 
-[Free software, open source](http://www.gnu.org/philosophy/free-sw.html), and [Creative Commons](http://creativecommons.org/) licenses are a good start, but we hope that someday they will not be needed anymore, as all knowledge will be available to all.
+[Free software, open source](http://www.gnu.org/philosophy/free-sw.html), and [Creative Commons](http://creativecommons.org/) licenses are a good start, but we hope that someday they will not be needed anymore, as all knowledge and information will be available to all.
 
 Technology should be as easy to use as it is necessary for good and non-stressful use, but not easier. Especially not at the expense of security, stability, or sustainability.
 
