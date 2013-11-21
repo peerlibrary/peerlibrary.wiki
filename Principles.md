@@ -22,7 +22,7 @@ It does not matter how you contribute. Everyone can contribute in their own way.
 
 If it is fun, it is good. Of course, just to the limits of freedoms of others.
 
-Formally, we are organized in a non-hierarchical community where common decisions are made consensually through constructive debate and arguments. Of course, we must pay attention to the informal power structures that inevitably emerge and be careful with the [tyranny of structurelessness](http://www.jofreeman.com/joreen/tyranny.htm), because the dissatisfied can in any moment [decide not to participate anymore](http://producingoss.com/en/social-infrastructure.html#forkability). That way, the whole project would be at loss.
+Formally, we strive to be organized as horizontally as possible, with common decision made consensually through constructive debate and arguments. However, we do understand that sometimes a hard call needs to be made, and we hope it will not be misused. Please hold us accountable.
 
 We quarrel only when we think that a particular solution is better for PeerLibrary than the other; after an argument-based discussion we accept the better solution without any personal grudges. It is not important whose proposal was chosen/not chosen, because the solution belongs to the project, not the individual. Furthermore, if somebody does not like the proposal, this does not mean that the proposer is not liked as well. The proposer is not the proposal.
 
