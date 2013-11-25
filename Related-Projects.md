@@ -48,6 +48,15 @@ KnowNodes is a decentralized way for groups of people with different needs to or
 
 **Good ideas:** All content is licensed under [CC-0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain dedication) which really makes sharing, use, reuse and remix easy. Attribution requirement of other CC licenses really creates a problem when you have many sources of data combined in one page, which happens with annotations.
 
+[MyScienceWork](http://www.mysciencework.com/)
+----------------------------------------------
+
+A European start-up with a goal to diffuse information and knowledge in a free and accessible way. Many ideas are similar to PeerLibrary and technical implementations interesting. For example, you can read publications in the browser where they render it through their custom PDF to HTML translator, including images and mathematical formulas, additionally providing links between references. Sadly, for reading more than one page they require you to register. They do not provide any annotation or other interaction features while reading. They provide a social network experience with a wall to post messages to your followers. It seems a lot of effort has been put into building a corpus of publications and rendering it in the browser. Project is not open source and no public API is available. As such it looks like yet another walled garden trying to lock users in. They do promote open access.
+
+**Collaboration:** Possibly federate publications and parsed meta-information about publications, links between publications and so on. They could integrate some of our features if codebase is compatible. Probably they could easily integrate [Hypothes.is](Related-Projects#hypothesis) with their PDF renderer.
+
+**Good ideas:** Rendering PDFs directly with the browser, without canvas. Providing social network aspects (although it would be probably better just to build upon existing like [SelectedPapers](Related-Projects#selectedpapers) is doing).
+
 [ShareLaTeX](https://www.sharelatex.com/)
 -----------------------------------------
 
@@ -103,8 +112,6 @@ To be added:
 [altmetrics](http://altmetrics.org/), [manifesto](http://altmetrics.org/manifesto/)
 
 [Rap Genius](http://rapgenius.com/)
-
-[MyScienceWork](http://www.mysciencework.com/)
 
 [ISSUU](http://issuu.com/)
 
