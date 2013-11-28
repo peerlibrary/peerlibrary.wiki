@@ -13,6 +13,8 @@ Data License
 
 All public data available through public API is licensed worldwide under [CC0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain) license. In other words, all data is seen as a common good and dedicated to the public domain. Although under this license there is no legal requirement of attribution, do not forget that using works of others without properly citing sources can be seen as plagiarism.
 
+For private data (private publications, private annotations, etc.) users retain full ownership and copyright and even if you can access private data by using public API in the name of the user, you should consult the user about the conditions under which you can use their private data.
+
 DDP Endpoints
 =============
 
