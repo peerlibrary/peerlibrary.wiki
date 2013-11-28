@@ -11,7 +11,7 @@ Protocol uses a [publish-subscribe](https://en.wikipedia.org/wiki/Publish-subscr
 Data License
 ============
 
-All public data available through public API is licensed worldwide under [CC0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain) license. In other words, all data is seen a common good and dedicated to the public domain. Although under this license there is no legal requirement of attribution, do not forget that using works of others without properly citing sources can be seen as plagiarism.
+All public data available through public API is licensed worldwide under [CC0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain) license. In other words, all data is seen as a common good and dedicated to the public domain. Although under this license there is no legal requirement of attribution, do not forget that using works of others without properly citing sources can be seen as plagiarism.
 
 DDP Endpoints
 =============
