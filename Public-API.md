@@ -8,6 +8,11 @@ Protocol uses a [publish-subscribe](https://en.wikipedia.org/wiki/Publish-subscr
 * [node-ddpclient](https://github.com/alansikora/node-ddpclient), JavaScript, node.js
 * [node-ddp-client](https://github.com/oortcloud/node-ddp-client), JavaScript, node.js, more callback style approach
 
+Data License
+============
+
+All public data available through public API is licensed worldwide under [CC0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain) license. In other words, all data is seen a common good and dedicated to the public domain. Although under this license there is no legal requirement of attribution, do not forget that using works of others without properly citing sources can be seen as plagiarism.
+
 DDP Endpoints
 =============
 
