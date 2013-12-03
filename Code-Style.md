@@ -27,6 +27,12 @@ Never set variables to `undefined`, instead, use `null`.
 
 All errors that are thrown or passed to callbacks should all be instances of `Error`. They should not be instances of `Meteor.Error` unless they are errors meant to go over the wire via DDP. That is, only use a `Meteor.Error` to specifically tell the client something, not to indicate a programming error or an unexpected condition in common code.
 
+Because CoffeeScript returns automatically last value in the function, we explicitly add empty `return` to all event handlers, like:
+
+    return # Make sure CoffeeScript does not return anything
+
+Otherwise we might sometimes return `false` which influences how the event is processed afterwards. This would be very hard to debug.
+
 Stylus
 ------
 
