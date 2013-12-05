@@ -73,7 +73,8 @@ Terminology
 
 Here are the conventions we are using:
 
-#### Authentication
+### Authentication ###
+
 * Sign in
 * Sign out
 * Create account
