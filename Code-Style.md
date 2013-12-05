@@ -71,7 +71,7 @@ Commit messages should be descriptive and full sentences. If possible, they shou
 Terminology
 -----------
 
-Here are the conventions we are using:
+Here are the conventions we are using.
 
 ### Authentication ###
 
