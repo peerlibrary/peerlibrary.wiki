@@ -67,3 +67,13 @@ Commit messages should be descriptive and full sentences. If possible, they shou
     In IE there is a problem when rendering when user is located
     higher than 2000m. By artificially lowering the height rendering
     now works again.
+
+Terminology
+-----------
+
+Here are the conventions we are using:
+
+#### Authentication
+* Sign in
+* Sign out
+* Create account
