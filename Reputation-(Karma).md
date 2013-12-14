@@ -54,3 +54,5 @@ Miscellaneous
 
 * User gets 500 karma points if validates the e-mail address.
 * User gets 100 karma points for each external authentication or other service it links the account to.
+* User gets 50 karma points if he or she reads privacy policy (we could embed some secret link or button into the text).
+* User gets 50 karma points if he or she reads terms of use  (we could embed some secret link or button into the text).
