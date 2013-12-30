@@ -26,7 +26,7 @@ Formally, we strive to be organized as horizontally as possible, with common dec
 
 We quarrel only when we think that a particular solution is better for PeerLibrary than the other; after an argument-based discussion we accept the better solution without any personal grudges. It is not important whose proposal was chosen/not chosen, because the solution belongs to the project, not the individual. Furthermore, if somebody does not like the proposal, this does not mean that the proposer is not liked as well. The proposer is not the proposal.
 
-We critically point out each other's mistakes so that everybody can learn and improve. Everybody makes mistakes. More importantly, [your mistake is not you](http://blog.red-bean.com/sussman/?p=96).
+We critically point out each other's mistakes so that everybody can learn and improve. [Everybody makes mistakes](http://www.codinghorror.com/blog/2006/05/the-ten-commandments-of-egoless-programming.html). More importantly, [your mistake is not you](http://blog.red-bean.com/sussman/?p=96).
 
 Users should feel empowered to experiment without having to worry about breaking anything. Providing undo functionality everywhere in PeerLibrary allows that.
 
