@@ -8,7 +8,7 @@ At the same time we want users to be empowered and feel safe in being active on 
 
 To address this, all interactions with PeerLibrary are possible at all times no matter your reputation. (With a possible exception of access to privacy sensitive data.) Any user can see what features and possibilities PeerLibrary provides for site operations and content. The difference is how the invoked action is executed. Can the user only propose an action and other users have to confirm it, or can the user execute the action immediately.
 
-Each action requires some level of karma points to be bid for its execution. If a user has enough points for a given action, action can be executed immediately as user can bid all necessary karma points him- or herself. Otherwise the action becomes just a proposal for the action and other users can bid for or against the action.
+Each action requires some level of karma points to be bid for its execution. If a user has enough points for a given action, action can be executed immediately as user can bid all necessary karma points themself. Otherwise the action becomes just a proposal for the action and other users can bid for or against the action.
 
 When a user reaches reputation which allows immediate execution of a given action, it is said that the user reached the privilege of that action. The privileges are not really privileges, but more a mark of graduation for a specific aspect of the site. Even after reaching a privilege for a given action, user can still decide to bid less in a particular case, if he or she is unsure about the action.
 
