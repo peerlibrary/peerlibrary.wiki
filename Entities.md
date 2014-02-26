@@ -20,7 +20,7 @@ Collection
 
 A collection ("playlist") of publications. Order of publications in the collection matter.
 
-Tags
-----
+Tag
+---
 
 With tags you can tag other entities. Tags can be both public and private. Public tags are collaboratively maintained by the community.
