@@ -41,3 +41,5 @@ To prevent high losses if PeerLibrary dies for any reason, we should proactively
 We should never be ashamed to integrate good ideas into PeerLibrary and we should be proud when somebody reuses and idea found in PeerLibrary.
 
 In our essence, we are kind and reasonable, without any hidden agendas.
+
+_See [Code of Conduct](Code-of-Conduct) for more information on how we communicate._
