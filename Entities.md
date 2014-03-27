@@ -3,7 +3,7 @@ A list of entities used in PeerLibrary.
 Publication
 -----------
 
-A publication. Can have metadata (information about the title, author(s), abstract, etc.) and information about the content (full-text content, URL of a PDF or some other media format).
+A publication. Can have metadata (information about the title, author(s), abstract, etc.) and information about the content (full-text content, URL of a PDF or some other media format). Private publications are not visible only to users who were added to have access to the publication, or imported the publication PDF. Closed access publications have metadata visible to anyone, but content is visible only to those who import a PDF and with that show that they have access to content. Open access publications are available to all.
 
 Person
 ------
