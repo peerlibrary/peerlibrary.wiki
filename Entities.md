@@ -28,7 +28,7 @@ PeerLibrary user or an author of the publication.
 Group
 -----
 
-A set of persons form a group. Used for permissions, but also can be a public group.
+A set of persons form a group. Used for permissions, but also can be a public group. Multiple groups with same name can exist on the site.
 
 Collection
 ----------
@@ -38,4 +38,4 @@ A collection ("playlist") of publications. Order of publications in the collecti
 Tag
 ---
 
-With tags you can tag other entities. Tags can be both public and private. Public tags are collaboratively maintained by the community.
+With tags you can tag other entities. Tags can be both public and private. Public tags are collaboratively maintained by the community. Multiple tags with same name can exist on the site.
