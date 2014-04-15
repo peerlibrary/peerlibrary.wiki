@@ -83,7 +83,7 @@ Content of an annotation can be modified:
 
 Annotation maintainers are appointed by anyone who can modify permissions.
 
-Annotation can be removed by anyone who can modify it.
+An annotation can be removed by anyone who can modify it.
 
 TODO: We might support that other users propose content changes directly (and not just through comments).
 
@@ -109,3 +109,21 @@ Adding comments
 Users can add comments if they have access to the annotation.
 
 TODO: Adding comments to public annotations will be limited by karma points.
+
+Comments
+===========
+
+Reading
+-------
+
+User can access comments only if they can access the annotation as well.
+
+Modifying comment
+-----------------
+
+Content of a comment can be modified by:
+ * anyone with enough karma points (TODO: Currently not implemented yet)
+ * a comment author
+ * a PeerLibrary site admin
+
+A comment can be removed by anyone who can modify it.
