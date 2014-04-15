@@ -83,6 +83,8 @@ Content of an annotation can be modified:
 
 Annotation maintainers are appointed by anyone who can modify permissions.
 
+Annotation can be removed by anyone who can modify it.
+
 TODO: We might support that other users propose content changes directly (and not just through comments).
 
 Modifying permissions
