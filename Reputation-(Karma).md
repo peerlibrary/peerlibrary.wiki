@@ -36,6 +36,7 @@ Actions
 * Tagging a publication, person, annotation, highlight with a public existing tag.
 * Creating a new public tag.
 * Metadata changes.
+* Maintaining a publication.
 * Duplicate entity resolution (so some publications or persons can be one and same person), merging entities, deciding which entity stays as primary and which are merged into.
 * Linking authenticated users to automatically made persons. (Already covered by entity resolution?)
 * Linking persons to the publication as an author. (Or is this already covered by metadata changes?)
