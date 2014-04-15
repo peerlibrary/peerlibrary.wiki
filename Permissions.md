@@ -35,6 +35,8 @@ TODO: We might support that other users propose metadata changes.
 
 TODO: Modifying publication author might be a special case because it grants permissions?
 
+TODO: What about merging publications together (duplicate entity resolution)?
+
 Modifying permissions
 ---------------------
 
@@ -134,6 +136,8 @@ A highlight can be removed by anyone who can modify it.
 
 TODO: What if a highlight is referenced by some annotation? Should we warn then? Disallow? (This in fact goes for any entity which can be referenced by an annotation.)
 
+TODO: What about merging highlights together which are in fact the same part of a publication?
+
 [Comments](Entities#comment)
 ================================
 
@@ -176,6 +180,8 @@ Person maintainers are appointed by anyone who can modify permissions.
 A person can be removed by anyone who can modify permissions. (Because persons are used for permissions as well.)
 
 TODO: We might support that other users propose person changes.
+
+TODO: What about merging persons together (duplicate entity resolution)?
 
 Modifying permissions
 ---------------------
