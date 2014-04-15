@@ -15,10 +15,10 @@ In addition, PeerLibrary site admins can access any publication (mostly used for
 
 Open and closed access is meant for otherwise publicly published publications, while private publications are meant for those who prefer that their not yet published publications are discussed in private. It is not reasonable to make a published publication private because anyone who has access to it can gain access to it (by for example importing its PDF). But at the same time, somebody who has a PDF of an unpublished publication probably should be easily connected with others discussing the publication by simply importing it.
 
-Modifying metadata and permissions
-----------------------------------
+Modifying metadata
+------------------
 
-Metadata and permissions of the publication can be modified:
+Metadata of the publication can be modified:
  * for public publications by:
    * anyone with enough karma points (TODO: Currently not implemented yet)
    * a PeerLibrary site admin
@@ -27,9 +27,25 @@ Metadata and permissions of the publication can be modified:
    * a PeerLibrary site admin
    * a publication maintainer
 
-Publication maintainers are appointed by anyone who can already modify metadata and permissions. User who first imported a given publication becomes the publication maintainer automatically.
+Publication maintainers are appointed by anyone who can modify permissions. User who first imported a given publication becomes the publication maintainer automatically.
 
-TODO: We might support that other users propose metadata or permissions changes.
+TODO: We might support that other users propose metadata changes.
+
+Modifying permissions
+---------------------
+
+Permissions of the publication can be modified:
+ * for public publications by:
+   * anyone with enough karma points (TODO: Currently not implemented yet)
+   * a PeerLibrary site admin
+   * a publication administrator
+ * for private publications by:
+   * a PeerLibrary site admin
+   * a publication administrator
+
+Publication administrators are appointed by anyone who can already modify permissions. User who first imported a given publication becomes the publication administrator automatically.
+
+Publication administrators are publication maintainer automatically (because they could anyway give themselves necessary permissions).
 
 Adding annotations and highlights
 ---------------------------------
@@ -37,3 +53,4 @@ Adding annotations and highlights
 Users can add highlights if they have read access to the publication content. Users can add annotations if they have read access to the publication, but not necessary to the content (they will have harder time linking to highlights, thought).
 
 TODO: Adding public annotations and highlights will be limited by karma points.
+
