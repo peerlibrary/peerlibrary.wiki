@@ -1,7 +1,7 @@
 PeerLibrary is supporting both private and public interactions with same publications and this page describes our permissions model to provide the balance between private and public use, while respecting the copyright of publications.
 
-Publications
-============
+[Publications](Entities#publication)
+====================================
 
 Reading
 -------
@@ -56,8 +56,8 @@ Users can add highlights if they have read access to the publication content. Us
 
 TODO: Adding public annotations and highlights to public publications will be limited by karma points.
 
-Annotations
-===========
+[Annotations](Entities#annotation)
+==================================
 
 Reading
 -------
@@ -110,9 +110,8 @@ Users can add comments if they have access to the annotation.
 
 TODO: Adding comments to public annotations will be limited by karma points.
 
-
-Highlights
-==========
+[Highlights](Entities#highlight)
+================================
 
 Reading
 -------
@@ -131,8 +130,8 @@ TODO: Currently modifying a highlight is not implemented yet.
 
 A highlight can be removed by anyone who can modify it.
 
-Comments
-========
+[Comments](Entities#comment)
+================================
 
 Reading
 -------
