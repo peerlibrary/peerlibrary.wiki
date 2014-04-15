@@ -33,10 +33,12 @@ Publication maintainers are appointed by anyone who can modify permissions. User
 
 TODO: We might support that other users propose metadata changes.
 
+TODO: Modifying publication author might be a special case because it grants permissions?
+
 Modifying permissions
 ---------------------
 
-Permissions of the publication can be modified:
+Permissions of a publication can be modified:
  * for public publications by:
    * a publication administrator (person or group)
    * anyone with enough karma points (TODO: Currently not implemented yet)
@@ -90,7 +92,7 @@ TODO: We might support that other users propose content changes directly (and no
 Modifying permissions
 ---------------------
 
-Permissions of the annotation can be modified:
+Permissions of an annotation can be modified:
  * for public annotations by:
    * an annotation administrator (person or group)
    * anyone with enough karma points (TODO: Currently not implemented yet)
@@ -130,6 +132,8 @@ TODO: Currently modifying a highlight is not implemented yet.
 
 A highlight can be removed by anyone who can modify it.
 
+TODO: What if a highlight is referenced by some annotation? Should we warn then? Disallow? (This in fact goes for any entity which can be referenced by an annotation.)
+
 [Comments](Entities#comment)
 ================================
 
@@ -147,6 +151,43 @@ Content of a comment can be modified by:
  * a PeerLibrary site admin
 
 A comment can be removed by anyone who can modify it.
+
+[Persons](Entities#person)
+==========================
+
+Reading
+-------
+
+Persons are always public.
+
+TODO: But access to some profile elements could probably be limited. Like e-mail address.
+
+Modifying person
+----------------
+
+A person can be modified by:
+ * a person themself
+ * a person maintainer (person or group)
+ * anyone with enough karma points (TODO: Currently not implemented yet)
+ * a PeerLibrary site admin
+
+Person maintainers are appointed by anyone who can modify permissions.
+
+A person can be removed by anyone who can modify permissions. (Because persons are used for permissions as well.)
+
+TODO: We might support that other users propose person changes.
+
+Modifying permissions
+---------------------
+
+Permissions of a person can be modified:
+ * a person administrator (person or group)
+ * anyone with enough karma points (TODO: Currently not implemented yet)
+ * a PeerLibrary site admin
+
+Person administrators are appointed by anyone who can already modify permissions. Person becomes their own person administrator automatically.
+
+Person administrators are person maintainers automatically (because they could anyway give themselves necessary permissions).
 
 
 
@@ -170,7 +211,7 @@ Adding/removing from the collection and modifying its metadata can be done:
    * a collection maintainer (person or group)
    * anyone with enough karma points (TODO: Currently not implemented yet)
    * a PeerLibrary site admin
- * for private annotations by:
+ * for private collections by:
    * a collection author (person or group)
    * a collection maintainer (person or group)
    * a PeerLibrary site admin
@@ -184,7 +225,7 @@ A collection can be removed by anyone who can modify it.
 Modifying permissions
 ---------------------
 
-Permissions of the collection can be modified:
+Permissions of a collection can be modified:
  * for public collections by:
    * a collection administrator (person or group)
    * anyone with enough karma points (TODO: Currently not implemented yet)
