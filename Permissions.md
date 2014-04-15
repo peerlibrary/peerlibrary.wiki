@@ -20,9 +20,9 @@ Modifying metadata
 
 Metadata of the publication can be modified:
  * for public publications by:
-   * anyone with enough karma points (TODO: Currently not implemented yet)
    * a publication author
    * a publication maintainer (person or group)
+   * anyone with enough karma points (TODO: Currently not implemented yet)
    * a PeerLibrary site admin
  * for private publications by:
    * a publication author
@@ -38,8 +38,8 @@ Modifying permissions
 
 Permissions of the publication can be modified:
  * for public publications by:
-   * anyone with enough karma points (TODO: Currently not implemented yet)
    * a publication administrator (person or group)
+   * anyone with enough karma points (TODO: Currently not implemented yet)
    * a PeerLibrary site admin
  * for private publications by:
    * a publication administrator (person or group)
@@ -72,13 +72,13 @@ Modifying annotation
 
 Content of an annotation can be modified:
  * for public annotations by:
-   * anyone with enough karma points (TODO: Currently not implemented yet)
    * an annotation author
-   * an annotation maintainer
+   * an annotation maintainer (person or group)
+   * anyone with enough karma points (TODO: Currently not implemented yet)
    * a PeerLibrary site admin
  * for private annotations by:
    * an annotation author
-   * an annotation maintainer
+   * an annotation maintainer (person or group)
    * a PeerLibrary site admin
 
 Annotation maintainers are appointed by anyone who can modify permissions.
@@ -92,8 +92,8 @@ Modifying permissions
 
 Permissions of the annotation can be modified:
  * for public annotations by:
-   * anyone with enough karma points (TODO: Currently not implemented yet)
    * an annotation administrator (person or group)
+   * anyone with enough karma points (TODO: Currently not implemented yet)
    * a PeerLibrary site admin
  * for private annotations by:
    * an annotation administrator (person or group)
@@ -122,8 +122,8 @@ Modifying highlight
 -------------------
 
 A highlight can be modified by:
- * anyone with enough karma points (TODO: Currently not implemented yet)
  * a highlight author
+ * anyone with enough karma points (TODO: Currently not implemented yet)
  * a PeerLibrary site admin
 
 TODO: Currently modifying a highlight is not implemented yet.
@@ -142,8 +142,59 @@ Modifying comment
 -----------------
 
 Content of a comment can be modified by:
- * anyone with enough karma points (TODO: Currently not implemented yet)
  * a comment author
+ * anyone with enough karma points (TODO: Currently not implemented yet)
  * a PeerLibrary site admin
 
 A comment can be removed by anyone who can modify it.
+
+
+
+
+
+[Collections](Entities#collection)
+==================================
+
+Reading
+-------
+
+ * public – collection is public and anybody can read it and access it
+ * private – collection is private, meaning only those explicitly listed as having access (directly or through groups) can read it and access it
+
+Modifying collection
+--------------------
+
+Adding/removing from the collection and modifying its metadata can be done:
+ * for public collections by:
+   * a collection author (person or group)
+   * a collection maintainer (person or group)
+   * anyone with enough karma points (TODO: Currently not implemented yet)
+   * a PeerLibrary site admin
+ * for private annotations by:
+   * a collection author (person or group)
+   * a collection maintainer (person or group)
+   * a PeerLibrary site admin
+
+Collection maintainers are appointed by anyone who can modify permissions.
+
+A collection authorship can be transferred by anyone who can modify permissions.
+
+A collection can be removed by anyone who can modify it.
+
+Modifying permissions
+---------------------
+
+Permissions of the collection can be modified:
+ * for public collections by:
+   * a collection administrator (person or group)
+   * anyone with enough karma points (TODO: Currently not implemented yet)
+   * a PeerLibrary site admin
+ * for private collections by:
+   * a collection administrator (person or group)
+   * a PeerLibrary site admin
+
+Collection administrators are appointed by anyone who can already modify permissions. Author becomes the collection administrator automatically.
+
+Collection administrators are collection maintainers automatically (because they could anyway give themselves necessary permissions).
+
+TODO: Should there be discussions/commenting of collections? Collections where one can propose changes? Or even work collaboratively together on a collection (based on karma points, requiring much less points that maintenance)? So along with public and private, a collaborative option could be possible?
