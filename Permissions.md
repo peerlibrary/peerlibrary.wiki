@@ -7,9 +7,9 @@ Reading
 -------
 
  * public:
-   * _open access_ – publication is open access and anybody can read it and access its subentities (annotations, highlights) (annotations and highlights can be further restricted)
-   * _closed access_ – publication is closed access, one has to have access (eg., institutional access, TODO: Currently not implemented yet) or show that they have access to the content of the publication (eg., by importing its PDF) to be able to read it, but metadata and access to subentities is available to anybody
- * _private_ – publication is private, meaning only those explicitly listed as having access (directly or through groups) can read it and access the publication and its subentities
+   * open access – publication is open access and anybody can read it and access its subentities (annotations, highlights) (annotations and highlights can be further restricted)
+   * closed access – publication is closed access, one has to have access (eg., institutional access, TODO: Currently not implemented yet) or show that they have access to the content of the publication (eg., by importing its PDF) to be able to read it, but metadata and access to subentities is available to anybody
+ * private – publication is private, meaning only those explicitly listed as having access (directly or through groups) can read it and access the publication and its subentities
 
 In addition, PeerLibrary site admins can access any publication (mostly used for debugging purposes and support) and any publication an user has in their library is always available to the user. If publication is public and later on it is switched to private, anyone who added the publication to their library will retain access to it. Rationale is that PeerLibary is a (collaborative) publication reader in the cloud. If you use it to read and organize publications and import your big collection of them (the one you were building up for years), you want to retain access to those publications in the cloud no matter how other users decide that permissions on the publication should be for new readers. In addition, if you would download a publication when it was public to your computer and store it there, you would retain access to it even if the publication was later on made private. Because we want to encourage use of a collaborative reader as this is the best way we can build knowledge on top publications together, we would like to not provide any incentive for users to download publications and read them outside the collaborative environment. So in this case we behave like a desktop application even if we are in the cloud.
 
@@ -21,11 +21,13 @@ Modifying metadata
 Metadata of the publication can be modified:
  * for public publications by:
    * anyone with enough karma points (TODO: Currently not implemented yet)
+   * a publication author
+   * a publication maintainer (person or group)
    * a PeerLibrary site admin
-   * a publication maintainer
  * for private publications by:
+   * a publication author
+   * a publication maintainer (person or group)
    * a PeerLibrary site admin
-   * a publication maintainer
 
 Publication maintainers are appointed by anyone who can modify permissions. User who first imported a given publication becomes the publication maintainer automatically.
 
@@ -37,20 +39,71 @@ Modifying permissions
 Permissions of the publication can be modified:
  * for public publications by:
    * anyone with enough karma points (TODO: Currently not implemented yet)
+   * a publication administrator (person or group)
    * a PeerLibrary site admin
-   * a publication administrator
  * for private publications by:
+   * a publication administrator (person or group)
    * a PeerLibrary site admin
-   * a publication administrator
 
 Publication administrators are appointed by anyone who can already modify permissions. User who first imported a given publication becomes the publication administrator automatically.
 
-Publication administrators are publication maintainer automatically (because they could anyway give themselves necessary permissions).
+Publication administrators are publication maintainers automatically (because they could anyway give themselves necessary permissions).
 
 Adding annotations and highlights
 ---------------------------------
 
 Users can add highlights if they have read access to the publication content. Users can add annotations if they have read access to the publication, but not necessary to the content (they will have harder time linking to highlights, thought).
 
-TODO: Adding public annotations and highlights will be limited by karma points.
+TODO: Adding public annotations and highlights to public publications will be limited by karma points.
 
+Annotations
+===========
+
+Reading
+-------
+
+ * public – annotation is public and anybody can read it and access its subentities (comments)
+ * private – annotation is private, meaning only those explicitly listed as having access (directly or through groups) can read it and access the annotation and its subentities
+
+User can access annotations only if they can access the publication as well.
+
+Modifying annotation
+--------------------
+
+Content of an annotation can be modified:
+ * for public annotations by:
+   * anyone with enough karma points (TODO: Currently not implemented yet)
+   * an annotation author
+   * an annotation maintainer
+   * a PeerLibrary site admin
+ * for private annotations by:
+   * an annotation author
+   * an annotation maintainer
+   * a PeerLibrary site admin
+
+Annotation maintainers are appointed by anyone who can modify permissions.
+
+TODO: We might support that other users propose content changes directly (and not just through comments).
+
+Modifying permissions
+---------------------
+
+Permissions of the annotation can be modified:
+ * for public annotations by:
+   * anyone with enough karma points (TODO: Currently not implemented yet)
+   * an annotation administrator (person or group)
+   * a PeerLibrary site admin
+ * for private annotations by:
+   * an annotation administrator (person or group)
+   * a PeerLibrary site admin
+
+Annotation administrators are appointed by anyone who can already modify permissions. Author becomes the annotation administrator automatically.
+
+Annotation administrators are annotation maintainers automatically (because they could anyway give themselves necessary permissions).
+
+Adding comments
+---------------
+
+Users can add comments if they have access to the annotation.
+
+TODO: Adding comments to public annotations will be limited by karma points.
