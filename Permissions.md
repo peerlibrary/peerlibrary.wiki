@@ -110,8 +110,29 @@ Users can add comments if they have access to the annotation.
 
 TODO: Adding comments to public annotations will be limited by karma points.
 
+
+Highlights
+==========
+
+Reading
+-------
+
+User can access highlights only if they can access the publication content as well.
+
+Modifying highlight
+-------------------
+
+A highlight can be modified by:
+ * anyone with enough karma points (TODO: Currently not implemented yet)
+ * a highlight author
+ * a PeerLibrary site admin
+
+TODO: Currently modifying a highlight is not implemented yet.
+
+A highlight can be removed by anyone who can modify it.
+
 Comments
-===========
+========
 
 Reading
 -------
