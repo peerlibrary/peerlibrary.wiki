@@ -245,7 +245,7 @@ Members of a group can decide to make their membership private or public.
 Work in a group
 ---------------
 
-Working in a group, for both public and private groups by any member of the group.
+Working in a group, for both public and private groups by any member of the group. If the group is public, all work in the group is visible to everyone, if it is private, work is visible only to those who have access to it.
 
 [Collections](Entities#collection)
 ==================================
