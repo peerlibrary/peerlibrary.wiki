@@ -200,9 +200,52 @@ Assigning authorship
 
 TODO: How we deal with assigning authorship of publications?
 
+[Groups](Entities#group)
+========================
 
+Group names are not unique.
 
+Reading
+-------
 
+ * public – group is public and anybody can read it and access it
+ * private – group is private, meaning only those explicitly listed as having access (directly or through groups) can read it and access it
+
+Because groups are used also for permissions existence of a private group can be sometimes observed through permissions.
+
+Modifying group
+---------------
+
+Metadata of the group can be modified:
+ * for public groups by:
+   * a group maintainer (person or group)
+   * anyone with enough karma points (TODO: Currently not implemented yet)
+   * a PeerLibrary site admin
+ * for private groups by:
+   * a group maintainer (person or group)
+   * a PeerLibrary site admin
+
+Group maintainers are appointed by anyone who can modify permissions.
+
+A group can be removed by anyone who can modify permissions. (Because groups are used for permissions as well.)
+
+Modifying permissions (group membership)
+----------------------------------------
+
+Permissions of a group and group membership can be modified, for both public and private groups by:
+ * a group administrator (person or group)
+ * a PeerLibrary site admin
+
+Group administrators are appointed by anyone who can already modify permissions.
+
+Group administrators are group maintainers automatically (because they could anyway give themselves necessary permissions).
+
+Members of a group can decide to make their membership private or public.
+
+Work in a group
+---------------
+
+Working in a group, for both public and private groups by any member of the group.
 
 [Collections](Entities#collection)
 ==================================
