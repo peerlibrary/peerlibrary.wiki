@@ -291,7 +291,7 @@ Tag maintainers are appointed by anyone who can modify permissions.
 
 All tags except public owned tags can be removed by anyone who can modify its metadata. Public owned tags can be removed by anyone who can modify its permissions.
 
-When public unconfirmed tags become confirmed, current maintainers and administrators loose permissions over the tag. By creating a public unconfirmed tag you contributing it to the commons/community and once the community adopts it you will not have permissions over it anymore. If this is not what you want, you can request public owned tag or create a private tag.
+When public unconfirmed tags become confirmed, current maintainers and administrators loose permissions over the tag. By creating a public unconfirmed tag you are contributing it to the commons/community and once the community adopts it you will not have (necessary) permissions over it anymore (except if you have enough karma points). If this is not what you want, you can request public owned tag or create a private tag.
 
 TODO: What about merging tags together (duplicate entity resolution)?
 
