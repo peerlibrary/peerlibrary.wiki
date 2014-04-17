@@ -134,12 +134,12 @@ TODO: Currently modifying a highlight is not implemented yet.
 
 A highlight can be removed by anyone who can modify it.
 
-TODO: What if a highlight is referenced by some annotation? Should we warn then? Disallow? (This in fact goes for any entity which can be referenced by an annotation.)
+TODO: What if a highlight is referenced by some annotation? Should we warn then? Disallow? (This in fact goes for any entity which can be referenced by an annotation.) Maybe we should make it that a highlight author can modify a highlight just until somebody else references it as well (after that they have to have satisfy other conditions).
 
 TODO: What about merging highlights together which are in fact the same part of a publication?
 
 [Comments](Entities#comment)
-================================
+============================
 
 Reading
 -------
@@ -195,6 +195,11 @@ Person administrators are appointed by anyone who can already modify permissions
 
 Person administrators are person maintainers automatically (because they could anyway give themselves necessary permissions).
 
+Assigning authorship
+--------------------
+
+TODO: How we deal with assigning authorship of publications?
+
 
 
 
@@ -245,3 +250,78 @@ Collection administrators are appointed by anyone who can already modify permiss
 Collection administrators are collection maintainers automatically (because they could anyway give themselves necessary permissions).
 
 TODO: Should there be discussions/commenting of collections? Collections where one can propose changes? Or even work collaboratively together on a collection (based on karma points, requiring much less points that maintenance)? So along with public and private, a collaborative option could be possible?
+
+[Tags](Entities#tag)
+====================
+
+There are four tag types:
+ * public owned – public tags owned and maintained by the owner (trademark tags, institutional tags, endorsement tags, etc.) (TODO: Currently not implemented yet)
+ * public confirmed – public tags created by the community, maintained by the community (TODO: Currently not implemented yet)
+ * public unconfirmed – public tags created by the community, but not yet reviewed/confirmed/maintained by the community
+ * private – private tags for internal/personal use
+
+Tag names are not unique.
+
+Reading
+-------
+
+ * public – tag is public and anybody can read it and access it
+ * private – tag is private, meaning only those explicitly listed as having access (directly or through groups) can read it and access it
+
+Modifying metadata
+------------------
+
+Description and metadata of the tag can be modified:
+ * for public owned tags by
+   * a tag maintainer (person or group)
+   * anyone with enough karma points (TODO: Currently not implemented yet)
+   * a PeerLibrary site admin
+ * for public confirmed tags by:
+   * anyone with enough karma points (TODO: Currently not implemented yet)
+   * a PeerLibrary site admin
+ * for public unconfirmed tags by:
+   * a tag maintainer (person or group)
+   * anyone with enough karma points (TODO: Currently not implemented yet)
+   * a PeerLibrary site admin
+ * for private tags by:
+   * a tag maintainer (person or group)
+   * a PeerLibrary site admin
+
+Tag maintainers are appointed by anyone who can modify permissions.
+
+All tags except public owned tags can be removed by anyone who can modify its metadata. Public owned tags can be removed by tag administrator.
+
+When public unconfirmed tags become confirmed, current maintainers and administrators loose permissions over the tag. It has to be clearly explained that by creating a public unconfirmed tag you giving it to the community and once the community adopts it, you will not have permissions over it anymore. If this is not what you want, you can request public owned tag or create a private tag.
+
+TODO: What about merging tags together (duplicate entity resolution)?
+
+Modifying permissions
+---------------------
+
+Permissions of a tag can be modified:
+ * for public owned tags by
+   * a tag administrator (person or group)
+   * anyone with enough karma points (TODO: Currently not implemented yet)
+   * a PeerLibrary site admin
+ * for public confirmed tags by:
+   * anyone with enough karma points (TODO: Currently not implemented yet)
+   * a PeerLibrary site admin
+ * for public unconfirmed tags by:
+   * a tag administrator (person or group)
+   * anyone with enough karma points (TODO: Currently not implemented yet)
+   * a PeerLibrary site admin
+ * for private tags by:
+   * a tag administrator (person or group)
+   * a PeerLibrary site admin
+
+Tag administrators are appointed by anyone who can already modify permissions. Author becomes the tag administrator automatically.
+
+Tag administrators are tag maintainers automatically (because they could anyway give themselves necessary permissions).
+
+Tagging
+-------
+
+ * public owned – owner can decide if anybody can use the tag to tag, can propose the tag, or if only an explicit tagger (person or group) can tag
+ * public confirmed, public unconfirmed, private – whoever can access the tag can tag with the tag
+
+For public owned tags, tag taggers are appointed by anyone who can modify permissions.
