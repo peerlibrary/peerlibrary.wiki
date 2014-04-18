@@ -1,5 +1,3 @@
-# Glyph Font
-
 For icons in the user interface we are using a font with vector glyphs.
 
 The font is generated out of multiple glyphs from multiple fonts on [fontello.com](http://fontello.com).
