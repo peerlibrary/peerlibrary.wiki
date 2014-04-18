@@ -5,7 +5,7 @@ The font is generated out of multiple glyphs from multiple fonts on [Fontello](h
 Fontello prepares:
 * 4 font files which go into `/public/fonts/`
 * the main css file which goes to `/client/css/lib/glyph.css` (we don't import IE variants)
-* a config.json file which is renamed to `glyph.json` and placed into `/client/css/lib/` as well.
+* a `config.json` file which is renamed to `glyph.json` and placed into `/client/css/lib/` as well.
 
 Adding new glyphs to the font
 -----------------------------
