@@ -69,7 +69,7 @@ Reading
  * public – annotation is public and anybody can read it and access its subentities (comments)
  * private – annotation is private, meaning only those explicitly listed as having access (directly or through groups) can read it and access the annotation and its subentities
 
-User can access annotations only if they can access the publication as well.
+Users can access annotations only if they can access the publication as well.
 
 Modifying annotation
 --------------------
@@ -120,7 +120,7 @@ TODO: Adding comments to public annotations will be limited by karma points.
 Reading
 -------
 
-User can access highlights only if they can access the publication content as well.
+Users can access highlights only if they can access the publication content as well.
 
 Modifying highlight
 -------------------
@@ -144,7 +144,7 @@ TODO: What about merging highlights together which are in fact the same part of 
 Reading
 -------
 
-User can access comments only if they can access the annotation as well.
+Users can access comments only if they can access the annotation as well.
 
 Modifying comment
 -----------------
