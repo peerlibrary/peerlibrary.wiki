@@ -236,7 +236,7 @@ Permissions of a group and group membership can be modified, for both public and
  * a group administrator (person or group)
  * a PeerLibrary site admin
 
-Group administrators are appointed by anyone who can already modify permissions. Creator of a group becomes the collection administrator automatically.
+Group administrators are appointed by anyone who can already modify permissions. Creator of a group becomes the group administrator automatically.
 
 Group administrators are group maintainers automatically (because they could anyway give themselves necessary permissions).
 
