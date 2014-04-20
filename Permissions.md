@@ -29,7 +29,7 @@ Metadata of the publication can be modified:
    * a publication maintainer (person or group)
    * a PeerLibrary site admin
 
-Publication maintainers are appointed by anyone who can modify permissions. User who first imported a given publication becomes the publication maintainer automatically.
+Publication maintainers are appointed by anyone who can modify permissions.
 
 TODO: We might support that other users propose metadata changes.
 
@@ -191,7 +191,7 @@ Permissions of a person can be modified:
  * anyone with enough karma points (TODO: Currently not implemented yet)
  * a PeerLibrary site admin
 
-Person administrators are appointed by anyone who can already modify permissions. Person becomes their own person administrator automatically.
+Person administrators are appointed by anyone who can already modify permissions. Creator of a person becomes the person administrator automatically. Person becomes their own person administrator automatically.
 
 Person administrators are person maintainers automatically (because they could anyway give themselves necessary permissions).
 
