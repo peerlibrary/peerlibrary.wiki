@@ -211,6 +211,8 @@ Reading
  * public – group is public and anybody can read it and access it
  * private – group is private, meaning only those explicitly listed as having access (directly or through groups) can read it and access it
 
+Group members have always access to a group.
+
 Because groups are used also for permissions existence of a private group can be sometimes observed through permissions.
 
 Modifying group
