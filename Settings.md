@@ -126,7 +126,7 @@ NODE_PATH=~/.meteor/tools/latest/lib/node_modules
 ```
 
 ```
-PKG_CONFIG_PATH=/opt/X11/lib/pkgconfig
+PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/opt/X11/lib/pkgconfig
 ```
 
 There are other environment variables you can use to configure Meteor, node.js, or various packages.
