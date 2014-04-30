@@ -119,33 +119,55 @@ PeerLibrary allows exposing email addresses of registered users in a way which i
 Environment variables
 ---------------------
 
+Environment variables can be set by `export`ing them before running `mrt`, or prepending them before, like:
+
 ```
-MAIL_URL=smtp://localhost:25
+ROOT_URL=https://peerlibrary.org mrt
 ```
+
+To configure through which SMTP server PeerLibrary is sending e-mail, set [MAIL_URL](http://docs.meteor.com/#email) environment variable.
+
+```
+MAIL_URL=smtp://<username>:<password>@<host>:<port>
+```
+
+Configure where the PeerLibrary is [running](http://docs.meteor.com/#meteor_absoluteurl):
 
 ```
 ROOT_URL=https://peerlibrary.org
 ```
 
+If you are running multiple instances of PeerLibrary to distribute [PeerDB](https://github.com/peerlibrary/meteor-peerdb) load, configure number of PeerDB instances here. Suggested setting is that your web-facing instances disable PeerDB by setting `PEERDB_INSTANCES` to `0`, and then you have dedicated PeerDB instances.
+
 ```
 PEERDB_INSTANCES=1
 ```
+
+If you are running multiple PeerDB instances, which instance is this? It is zero-based index so if you configured `PEERDB_INSTANCES=2`, you have to have two instances, one with `PEERDB_INSTANCE=0` and another with `PEERDB_INSTANCE=1`.
 
 ```
 PEERDB_INSTANCE=0
 ```
 
+If you want migrations to not run, set `PEERDB_MIGRATIONS_DISABLED` to a true value. Recommended setting is that only one web-facing instance has migrations enabled and all other, including PeerDB instances, have them disabled. This prevents any possible conflicts which could happen because of running migrations in parallel.
+
 ```
 PEERDB_MIGRATIONS_DISABLED=
 ```
+
+Recommended is that you are running node.js installation which is bundled with Meteor. You can configure your `PATH` to use it with precedence.
 
 ```
 PATH=~/.meteor/tools/latest/bin:$PATH
 ```
 
+And similar for node.js modules path.
+
 ```
 NODE_PATH=~/.meteor/tools/latest/lib/node_modules
 ```
+
+[pdf.js](https://github.com/peerlibrary/meteor-pdf.js) requires on the server side packages which have to be compiled natively. You might have to tell the compilation step where to find `pkgconfig` definitions with `PKG_CONFIG_PATH`. Default is `/opt/X11/lib/pkgconfig` which should work on Mac OS X.
 
 ```
 PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/opt/X11/lib/pkgconfig
