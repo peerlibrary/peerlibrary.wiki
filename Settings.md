@@ -1,7 +1,7 @@
 You can configure runtime behavior of PeerLibrary through [Meteor.settings](http://docs.meteor.com/#meteor_settings) and environment variables.
 
 Settings
---------
+========
 
 For settings, create a `settings.json` file with one or more fields you want to configure, and pass it when running `mrt`, like:
 
@@ -9,7 +9,8 @@ For settings, create a `settings.json` file with one or more fields you want to 
 mrt --settings=settings.json
 ```
 
-### Fields ###
+Fields
+------
 
 Name of the PeerLibrary installation.
 
@@ -117,7 +118,7 @@ PeerLibrary allows exposing email addresses of registered users in a way which i
 ```
 
 Environment variables
----------------------
+=====================
 
 Environment variables can be set by `export`ing them before running `mrt`, or prepending them before, like:
 
