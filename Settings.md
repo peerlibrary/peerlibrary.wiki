@@ -167,7 +167,7 @@ And similar for node.js modules path.
 NODE_PATH=~/.meteor/tools/latest/lib/node_modules
 ```
 
-[pdf.js](https://github.com/peerlibrary/meteor-pdf.js) requires on the server side packages which have to be compiled natively. You might have to tell the compilation step where to find `pkgconfig` definitions with `PKG_CONFIG_PATH`. Default is `/opt/X11/lib/pkgconfig` which should work on Mac OS X.
+[pdf.js](https://github.com/peerlibrary/meteor-pdf.js) requires on the server side packages which have to be compiled natively. You might have to tell the compilation step where to find `pkgconfig` definitions with `PKG_CONFIG_PATH`. Default is to add `/opt/X11/lib/pkgconfig` to the list, which should help make things work on Mac OS X.
 
 ```
 PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/opt/X11/lib/pkgconfig
