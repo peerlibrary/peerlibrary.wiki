@@ -155,6 +155,13 @@ If you want migrations to not run, set `PEERDB_MIGRATIONS_DISABLED` to a true va
 PEERDB_MIGRATIONS_DISABLED=
 ```
 
+When running multiple instances you want to connect them all to the same database. You have to configure both normal MongoDB connection and also [oplog connection](https://github.com/meteor/meteor/wiki/Oplog-Observe-Driver). You can use your own MongoDB instance or connect to one provided by running Meteor in development mode. In the latter case the recommended way is that one web-facing instance runs MongoDB and all other instances connect to that MongoDB.
+
+```
+MONGO_OPLOG_URL='mongodb://127.0.0.1:3001/local'
+MONGO_URL='mongodb://127.0.0.1:3001/meteor'
+```
+
 Recommended is that you are running node.js installation which is bundled with Meteor. You can configure your `PATH` to use it with precedence.
 
 ```
