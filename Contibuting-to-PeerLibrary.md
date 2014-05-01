@@ -1,1 +1,1 @@
-See [contributing](https://github.com/peerlibrary/peerlibrary/blob/master/CONTRIBUTING.md) file in the PeerLibrary repository.
+See [contributing](https://github.com/peerlibrary/peerlibrary/blob/development/CONTRIBUTING.md) file in the PeerLibrary repository.
