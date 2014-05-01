@@ -1,4 +1,4 @@
-PeerLibrary development model roughly follows [this git branching model](http://nvie.com/posts/a-successful-git-branching-model/). Additionally, even for project members with push access to the repository, we are using GitHub pull requests to achieve code review for any code pushed to the repository.
+PeerLibrary development model roughly follows [this git branching model](http://nvie.com/posts/a-successful-git-branching-model/). Main difference is that we have releases, but at the same time we regularly update `master` branch with new smaller backwards-compatible features and push them to our users. We release new versions when there are backwards-incompatible changes which require more testing to determine that upgrade path works. Additionally, even for project members with push access to the repository, we are using GitHub pull requests to achieve code review for any code pushed to the repository.
 
 Steps are as follows:
 
