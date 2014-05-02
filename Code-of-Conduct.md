@@ -13,10 +13,11 @@ If you believe someone is violating the code of conduct, we ask that you report 
 * **Be respectful.** Not all of us will agree all the time, but disagreement is no excuse for poor behavior and poor manners. We might all experience some frustration now and then, but we cannot allow that frustration to turn into a personal attack. It is important to remember that a community where people feel uncomfortable or threatened is not a productive one. Members of the PeerLibrary community should be respectful when dealing with other members as well as with people outside the PeerLibrary community.
 * **Be careful in the words that you choose.** We are a community of professionals, and we conduct ourselves professionally. Be kind to others. Do not insult or put down other participants. Harassment and other exclusionary behavior are not acceptable. This includes, but is not limited to:
   * Violent threats or language directed against another person.
-  * Racist, sexist, classist, elitist, intellectually orthodox, or otherwise oppressive language.
+  * Sexist, racist, or otherwise discriminatory jokes and language.
+  * Classist, elitist, intellectually orthodox, or otherwise oppressive language.
   * Posting sexually explicit or violent material.
   * Posting (or threatening to post) other people's personally identifying information ("doxing").
-  * Personal insults, especially those using oppressive terms.
+  * Personal insults, especially those using racist, sexist, or otherwise oppressive terms.
   * Unwelcome sexual attention.
   * Advocating for, or encouraging, any of the above behavior.
   * Repeated harassment of others. In general, if someone asks you to stop, then stop.
