@@ -60,7 +60,7 @@ We document templates with inline comments and TODOs where we do use spaces to m
 Commit messages
 ---------------
 
-Commit messages should be descriptive and full sentences. If possible, they should reference relevant tickets (by appending something like `See #123`) or even close them (`Fixes #123`). GitHub recognizes that. If longer commit message is suitable (which is always a good think), first one line summary should be made (50 characters is a soft limit), followed by an empty line, followed by a multi-line message:
+Commit messages should be descriptive and full sentences. If possible, they should reference relevant tickets (by appending something like `See #123`) or even close them (`Fixes #123`). GitHub recognizes that. If longer commit message is suitable (which is always a good thing), first one line summary should be made (50 characters is a soft limit), followed by an empty line, followed by a multi-line message:
 
     Added artificially lowering of the height in IE. Fixes #123
     
