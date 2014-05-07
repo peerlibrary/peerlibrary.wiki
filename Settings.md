@@ -162,6 +162,12 @@ MONGO_OPLOG_URL=mongodb://127.0.0.1:3001/local
 MONGO_URL=mongodb://127.0.0.1:3001/meteor
 ```
 
+If you want Meteor to exit immediately after startup, set `EXIT_ON_STARTUP` to true. This is useful if you just want to make sure all dependencies and NPM packages are installed before running.
+
+``
+EXIT_ON_STARTUP=
+```
+
 Recommended is that you are running node.js installation which is bundled with Meteor. You can configure your `PATH` to use it with precedence.
 
 ```
