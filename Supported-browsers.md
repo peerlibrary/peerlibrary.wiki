@@ -9,8 +9,7 @@
 * Safari ?
 
 ### Internet explorer
-#### Notes on previous versions
-IE <=9 versions are not supported. Features missing:
+IE <=9 versions are not supported. Many required features are missing, such as:
 
 [File](https://developer.mozilla.org/en-US/docs/Web/API/File), [FileReader](https://developer.mozilla.org/en-US/docs/Web/API/FileReader) (TODO add more)
 
