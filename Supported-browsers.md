@@ -23,7 +23,7 @@ PeerLibrary is a single-page app and requires support for [modifying history](ht
 Optional features
 -----------------
 
-_These features can be used, but they need to have a fallback. Application has to work without those features supported._
+_These features can be used, but they need to have a fallback. PeerLibrary has to work without those features supported._
 
 * [Web workers](https://developer.mozilla.org/en-US/docs/Web/Guide/Performance/Using_web_workers)
- * transferring objects without cloning or structured cloning might not be supported in [postMessage](https://developer.mozilla.org/en-US/docs/Web/API/Worker.postMessage) even if there is web worker support
+ * transferring objects without cloning or structured cloning might not be supported in [postMessage](https://developer.mozilla.org/en-US/docs/Web/API/Worker.postMessage) even if there is a web worker support
