@@ -1,1 +1,1 @@
-See list on the right for all wiki pages.
+See the list on the right for all wiki pages.
