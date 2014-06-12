@@ -83,13 +83,13 @@ Some crypto operations need secret seed. This is this key. It should be simply a
 }
 ```
 
-Connect PeerLibrary to [Meteor APM](https://meteorapm.com/) monitoring dashboard. App ID and secret.
+Connect PeerLibrary to [Kadira](https://kadira.io/) monitoring dashboard. App ID and secret.
 
 ```
 {
-  "APM": {
-    "AppID": "<...>",
-    "AppSecret": "<...>"
+  "kadira": {
+    "appId": "<...>",
+    "appSecret": "<...>"
   }
 }
 ```
