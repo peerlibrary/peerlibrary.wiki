@@ -116,7 +116,7 @@ PeerLibrary allows exposing email addresses of registered users in a way which i
 }
 ```
 
-Latest blog post from [Peerlibrary blog](blog.peerlibrary.org) gets published on Peerlibrary index page. To enable that you need to set Tumblr API key as a private setting
+Latest blog post from [Peerlibrary blog](blog.peerlibrary.org) gets published on Peerlibrary index page. To enable that you need to set Tumblr API key as a private setting.
 
 ```
 {
