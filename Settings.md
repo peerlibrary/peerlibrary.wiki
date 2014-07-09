@@ -125,9 +125,7 @@ Peerlibrary allows you to publish latest blog post from your Tumblr blog on the 
 ```
 {
   "public": {
-    "tumblr": {
-      "blogUrl": "..."
-    }
+    "blogUrl": "..."
   },
   "tumblr": {
     "apiKey": "...",
