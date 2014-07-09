@@ -118,22 +118,20 @@ PeerLibrary allows exposing email addresses of registered users in a way which i
 
 Peerlibrary allows you to publish latest blog post from your Tumblr blog on the index page. To enable that, you need to:
 
-1. Set your blog URL
+1. Set your blog URL as a public setting
 2. Set your blog base hostname (yourblog.tumblr.com)
-3. Set Tumblr API key as a private setting.
+3. Set Tumblr API key
 
 ```
 {
   "public": {
     "tumblr": {
-      "blogUrl": "...",
-      "baseHostname": "..."
+      "blogUrl": "..."
     }
   },
-  "private": {
-    "tumblr": {
-      "apiKey": "..."
-    }
+  "tumblr": {
+    "apiKey": "...",
+    "baseHostname": "..."
   }
 }
 ```
