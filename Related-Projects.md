@@ -198,3 +198,62 @@ To be added:
 [Dryad](http://datadryad.org/)
 
 [perma.cc](http://perma.cc/)
+
+[Overview](https://www.overviewproject.org/), [project](http://overview.ap.org/)
+
+[Nature Network](http://network.nature.com/)
+
+[Scitable](http://www.nature.com/scitable)
+
+[BiomedExperts](http://www.biomedexperts.com/)
+
+[CCSd](http://ccsd.cnrs.fr/)
+
+[CritSuite](http://zesty.ca/crit/)
+
+[Open Archives Initiative Protocol](http://www.openarchives.org/OAI/openarchivesprotocol.html)
+
+[Liberating Research](http://www.lib-res.org/)
+
+[Peer Evaluation](http://peerevaluation.org/)
+
+[Public Knowledge Project](https://pkp.sfu.ca/), [Open Journal Systems](http://pkp.sfu.ca/ojs/)
+
+[The Open Academic Environment](http://www.oaeproject.org/)
+
+[DataThief](http://www.datathief.org/)
+
+[ScienceOpen](https://www.scienceopen.com/home)
+
+[Google Docs Viewer](https://docs.google.com/viewer)
+
+[BookShout](http://info.bookshout.com/)
+
+[Web Viewers](http://webviewers.org/xwiki/bin/view/Main/WebHome)
+
+[ViewerJS](http://viewerjs.org/)
+
+[Google Scholar Library](http://googlescholar.blogspot.co.uk/2013/11/google-scholar-library.html)
+
+[ResourceSync](http://www.openarchives.org/rs/toc)
+
+[Annotation Ontology](https://code.google.com/p/annotation-ontology/)
+
+[Domeo](http://swan.mindinformatics.org/)
+
+[unglue.it](https://unglue.it/)
+
+[A.nnotate](http://a.nnotate.com/)
+
+[The Winnower](https://thewinnower.com/)
+
+[Utopia Documents](http://utopiadocs.cs.man.ac.uk/)
+
+[Open Video Annotation Project](http://www.openvideoannotation.org/index.php)
+
+[Academic Torrents](http://academictorrents.com/)
+
+[PubChase](https://www.pubchase.com/)
+
+[Critique It](https://edu.critiqueit.com/)
+
