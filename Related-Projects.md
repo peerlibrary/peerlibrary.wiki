@@ -257,3 +257,19 @@ To be added:
 
 [Critique It](https://edu.critiqueit.com/)
 
+[Opening Science](http://www.openingscience.org/)
+
+[Journal Article Tag Suite](http://jats.nlm.nih.gov/)
+
+[Annotea](http://www.annotea.org/)
+
+[OA Sandbox](http://oa-sandbox.org/)
+
+[Microsoft Academic Search](http://academic.research.microsoft.com/)
+
+[AcaWiki](http://acawiki.org/Home)
+
+[ScienceGist](http://www.sciencegist.com/)
+
+[Notable PDF](http://www.notablepdf.com/), [Chrome extension](https://chrome.google.com/webstore/detail/notable-pdf-%E2%80%93-viewer-and/ecnphlgnajanjnkcmbpancdjoidceilk?hl=en-US&utm_source=hn)
+
