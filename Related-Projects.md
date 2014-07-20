@@ -273,3 +273,72 @@ To be added:
 
 [Notable PDF](http://www.notablepdf.com/), [Chrome extension](https://chrome.google.com/webstore/detail/notable-pdf-%E2%80%93-viewer-and/ecnphlgnajanjnkcmbpancdjoidceilk?hl=en-US&utm_source=hn)
 
+[OSC SciNet](http://scinet.osf.io/)
+
+[Fargo.io](http://fargo.io)
+
+[Center for Open Science](http://centerforopenscience.org/)
+
+[Sciencescape](https://sciencescape.org/)
+
+[Partridge project](http://papro.org.uk/)
+
+[Open Repository](http://www.openrepository.com/)
+
+[Annotorious](https://annotorious.github.io/)
+
+[iCyte](http://www.icyte.com/)
+
+[ArchivesSpace](http://archivesspace.org/)
+
+[Calaméo](http://en.calameo.com/)
+
+[The Open Journal](http://theoj.org/)
+
+[Peerage of Science](http://www.peerageofscience.org/)
+
+[Standard Analytics](http://www.standardanalytics.io/)
+
+[SocialCite](http://www.social-cite.org/)
+
+[Faculty of 1000](http://f1000.com/)
+
+[Nanopub.org](http://nanopub.org/wordpress/)
+
+[Overleaf](https://www.writelatex.com/overleaf)
+
+[Axios review](http://axiosreview.org/)
+
+[SciPlore](http://sciplore.org/)
+
+[SciRate](https://scirate.com/)
+
+[Scholastica](https://scholasticahq.com/)
+
+[Scholarometer](http://scholarometer.indiana.edu/)
+
+[KWARC](https://kwarc.info/)
+
+[SharePoint](http://www.vizit.com/sharepoint-pdf/)
+
+[Feedbooks](http://www.feedbooks.com/)
+
+[Pundit](https://thepund.it/)
+
+[Citation Style Language](http://citationstyles.org/)
+
+[Open Scholar](http://www.openscholar.org.uk/)
+
+[Academic Karma](http://academickarma.org/)
+
+[ParsCit](http://aye.comp.nus.edu.sg/parsCit/)
+
+[Open Syllabus Project](http://opensyllabusproject.org/)
+
+[DataCite](http://www.datacite.org/)
+
+[Article-Level Metrics](https://articlemetrics.github.io/)
+
+[citoid](https://www.mediawiki.org/wiki/Citoid)
+
+[Common Libraries](http://commonlibraries.cc/)
