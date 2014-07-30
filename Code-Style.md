@@ -78,3 +78,4 @@ Here are the conventions we are using.
 * Sign in
 * Sign out
 * Create account
+* Email (without -)
