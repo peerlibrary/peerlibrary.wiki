@@ -33,6 +33,17 @@ Because CoffeeScript returns automatically last value in the function, we explic
 
 Otherwise we might sometimes return `false` which influences how the event is processed afterwards. This would be very hard to debug.
 
+Event handlers on templates take two arguments: event and template. We should always use verbose names for those arguments, like:
+
+    'click button': (event, template) ->
+
+When we catch errors we should always use verbose name for error variable, like:
+
+    try
+       ...
+    catch error
+       ...
+
 Stylus
 ------
 
