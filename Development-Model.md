@@ -8,6 +8,6 @@ Steps are as follows:
 4. Make the change(s) in that branch on your local machine.
 5. Commit and push changes to the branch.
 6. Create a pull request against your base branch for the proposed changes as soon as possible. This allows others to know about the changes you are working on.
-7. When you are ready to have the changes reviewed (this can be multiple times during the pull request development), post a comment to let the community know that you would like someone to look over the code in your pull request. (NOTE: Comments on pull requests send e-mails to project members, while pushing commits do not. This is why a comment is important to alert others of your changes, and also to clarify that they are ready for review.)
+7. When you are ready to have the changes reviewed (this can be multiple times during the pull request development), post a comment to let the community know that you would like someone to look over the code in your pull request and label a pull request with _code review needed_ GitHub label. (NOTE: Comments on pull requests send e-mails to project members, while pushing commits do not. This is why a comment is important to alert others of your changes, and also to clarify that they are ready for review.)
 8. At least one other project member should review your code, make comments and suggestions, which you should address, and let you know when they believes that the pull request is ready for merge. This is an iterative process.
 9. After you are satisfied with the pull request as well, you should merge it yourself.
