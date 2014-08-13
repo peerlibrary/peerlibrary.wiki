@@ -6,7 +6,7 @@ _Please feel free to add any related projects you might know about, or update an
 https://twitter.com/OpenRevTeam
 
 
-openrev.org is a public web service that allows uploading and commenting papers online, much like peerlibrary does. The development team consists of a number of graduate students of Harvard University ([about](http://www.openrev.org/about-us)), and the website is public since August 12, 2014.
+openrev.org is a public web service that allows uploading and commenting papers online, much like peerlibrary does. The development team consists of [a number of graduate students of Harvard University](http://www.openrev.org/about-us), and the website is public since August 12, 2014.
 
 The source code of openrev.org is not freely available (yet?). Judging from the HTML and JavaScript code, openrev.org uses Drupal 7 with its [JavaScript functionality](https://www.drupal.org/node/121997). The interface is not reactive. Comments are stored in MarkDown. MathJax markup and image uploads in comment fields are allowed.
 
