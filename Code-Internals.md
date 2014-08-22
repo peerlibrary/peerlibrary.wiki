@@ -8,6 +8,8 @@ We are using a [fork of Meteor](https://github.com/peerlibrary/meteor/tree/peerl
  * allow redefining an existing template, so that we can redefine some Accounts UI templates while keeping the rest
  * increase testing timeout because [PeerDB](https://github.com/peerlibrary/meteor-peerdb) tests take a long time where it seems things hang, but not really
  * allow setting initial static page `<title/>`
+ * allow setting initial content of the static page `<body/>`
+ * make all JavaScript files be loaded at the end of the `<body/>` so that content of the body (loading animation) is displayed while JavaScript files are being loaded
 
 PeerDB
 ------
