@@ -60,6 +60,20 @@ Users can add highlights if they have read access to the publication content. Us
 
 TODO: Adding public annotations and highlights to public publications will be limited by karma points.
 
+Manage related jobs
+-------------------
+
+Related jobs of the publication can be managed:
+ * for public publications by:
+   * a publication author
+   * a publication maintainer (person or group)
+   * anyone with enough karma points (TODO: Currently not implemented yet)
+   * a PeerLibrary site admin
+ * for private publications by:
+   * a publication author
+   * a publication maintainer (person or group)
+   * a PeerLibrary site admin
+
 [Annotations](Entities#annotation)
 ==================================
 
