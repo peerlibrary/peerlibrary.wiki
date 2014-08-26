@@ -186,6 +186,12 @@ If you want Meteor to exit immediately after startup, set `EXIT_ON_STARTUP` to t
 EXIT_ON_STARTUP=
 ```
 
+By default files created by PeerLibrary (like cached PDFs, thumbnails generated, etc.) are stored under `.meteor/storage/` directory inside PeerLibrary root directory. You can configure other location by setting `STORAGE_DIRECTORY`.
+
+```
+STORAGE_DIRECTORY=
+```
+
 Recommended is that you are running node.js installation which is bundled with Meteor. You can configure your `PATH` to use it with precedence.
 
 ```
