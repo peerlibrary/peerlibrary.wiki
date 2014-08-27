@@ -180,6 +180,12 @@ MONGO_OPLOG_URL=mongodb://127.0.0.1:3001/local
 MONGO_URL=mongodb://127.0.0.1:3001/meteor
 ```
 
+To configure for how many worker instances given instance should configure for, set `WORKER_INSTANCES`. Probably you want all instances except worker instances themselves to have `WORKER_INSTANCES` set to `0` (to disable worker logic at that instance) and then on worker instances you set `WORKER_INSTANCES` to the number of worker instances you have, so that they split work accordingly.
+
+```
+WORKER_INSTANCES=1
+```
+
 If you want Meteor to exit immediately after startup, set `EXIT_ON_STARTUP` to true. This is useful if you just want to make sure all dependencies and NPM packages are installed before running.
 
 ```
