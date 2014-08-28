@@ -53,11 +53,11 @@ What is set as a sender for emails send by PeerLibrary?
 }
 ```
 
-Is a sender for emails a no-reply e-mail address:
+Is a sender for emails a no-reply e-mail address. Default is `false` if `from` is set, otherwise `true`.
 
 ```
 {
-  "fromNoReply": true
+  "fromNoReply": false
 }
 ```
 
