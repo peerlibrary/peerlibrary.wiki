@@ -53,6 +53,14 @@ What is set as a sender for emails send by PeerLibrary?
 }
 ```
 
+Is a sender for emails a no-reply e-mail address:
+
+```
+{
+  "fromNoReply": true
+}
+```
+
 To sync arXiv PDF cache you will need you will need [AWS](http://aws.amazon.com/) account [transfer costs will be billed against](http://arxiv.org/help/bulk_data_s3). Here you can configure your access key and secret.
 
 ```
