@@ -61,6 +61,16 @@ Is a sender for emails a no-reply e-mail address. Default is `false` if `from` i
 }
 ```
 
+List of IDs of example publications which are used to showcase PeerLibrary.
+
+```
+{
+  "public": {
+    "examples": []
+  }
+}
+```
+
 To sync arXiv PDF cache you will need you will need [AWS](http://aws.amazon.com/) account [transfer costs will be billed against](http://arxiv.org/help/bulk_data_s3). Here you can configure your access key and secret.
 
 ```
