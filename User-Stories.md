@@ -31,3 +31,7 @@ So my question: How do you go about keeping track of latest developments across 
 I'm looking for something with as minimal manual processing as possible, even if it means occasional false positives. I'm hoping that ACM has some kind of magic conference collector thingy I haven't heard of before. Bonus points if I can make it work with my existing RSS reader workflow.
 
 ***
+
+I've been stuck reading some fairly mathematical papers recently full of proofs and lemmas, etc, and it's annoying having to scroll back and forth to refer to the equations.
+
+What I would like to be able to do is to select a portion of a page (e.g. the definition of a lemma) and pull it out to a separate window. Then I can keep a window open with all the lemmas defined, while I continue reading the text of the paper.
