@@ -2,14 +2,6 @@ _Various user stories of what they use and expect from PeerLibrary-like tools an
 
 ***
 
-The two are very similar in features, but I prefer Zotero to Mendeley because of one small but important difference (important for me at least). Zotero has browser plugins for firefox and chrome that *automatically* download and save PDFs and their metadata for you from journal web pages, ACM digital library, Elsevier, and various other sites, including Google Scholar.
-
-This may seem like a small detail, but over years of use, I've found Zotero's 1-click approach really makes a difference.
-
-With Mendeley, I found myself constantly questioning whether a paper was "worth saving".
-
-***
-
 I also have another consideration, which is that I plan to do a lot of my reading on the train, on a tablet, rather that on my laptop. zotero has a nice plugin called zotfile that will automatically copy selected papers into your dropbox or box.com folder that you can sync with your tablet, and here's the important part, copy them BACK when you are done, with the pdf annotations saved as notes. I anticipate this being very helpful for me although I haven't used it much yet.
 
 ***
@@ -82,3 +74,29 @@ New:
 I like reference managers. The best integration with authoring tools has probably EndNote, which is nicely integrated with Word. Recently I am using Mendeley Desktop and I like that you can import a PDF and it discovers everything about the paper (especially if it is from a journal, and its annotation is usually completely correct). Sente maybe has a little better interface, but it does not know the trick with PDFs like Mendeley: instead you go to a related website, eg. PubMed, and there you click on a link to add an article. You add PDF later. Mendeley knows how to export into BibTex. But it has serious bugs with cloud synchronization. Sente has also some bugs, which are fixed slowly (I could get it to work with references in Word).
 
 In short, reference manager and repositories of PDFs and references have to be tightly integrated. All above mentioned have some kind of social platform as well, but there are many many ways to make that much better. Links with recommendation systems are missing and systems for analysis of references.
+
+***
+
++ 1 for Zotero, but  -1 for Mendeley. I've been using one or the other for around 4 years now, and I'm very happy with zotero: it's seen me through the bulk of my grad school career -- lots of papers, presentations, and now my dissertation as well. With Zotero, I've never lost a reference, and never felt like keeping my references organized and easy to retrieve was a problem.
+
+***
+
+The two are very similar in features, but I prefer Zotero to Mendeley because of one small but important difference (important for me at least). Zotero has browser plugins for firefox and chrome that *automatically* download and save PDFs and their metadata for you from journal web pages, ACM digital library, Elsevier, and various other sites, including Google Scholar. All you have to do is click a small button that appears on the page (that's what the browser plugin enables). It automatically downloads the PDF to your zotero library, creates an entry with the paper title, authors, and paper date, and attaches the PDF under that entry.
+
+In Mendeley, you have to download the paper, switch to mendeley, and then add the paper.
+
+This may seem like a small detail, but over years of use, I've found Zotero's 1-click approach really makes a difference. When I'm in the middle of a literature search, I'm already thinking very hard and maintaining a lot of mental state. I'm reading a whole bunch of abstracts, chasing upreferences, working my way up the citation tree. All the while, I'm trying to scope out the authors, terms, and methods that are relevant. When I'm in this state, It's much easier to preserve my flow, as well as maintain the paper trail with Zotero, because I don't have to stop and import a PDF every time I think something might be relevant, I just click an icon and move onto the next one, knowing I can come back to it later. This way, I end up saving more of my trail (which I usually prune down later, once I have a the lay of the land), because it's so friction-free to add a paper. With Mendeley, I found myself constantly questioning whether a paper was 'worth saving'.
+
+You may have a different opinion or different literature search flow.
+
+Other than that, they were identically useful for me (Zotero also has full-text PDF search, highlighting & notes etc and syncing across platforms). Mendeley actually does have a prettier UI, and the tablet app
+is very nice as well. Zotero doesn't have a tablet app. Both have integrations into MS Word. Zotero additionally does a nice export into bibtex, which is convenient for those of us who prefer LaTeX.
+
+***
+
+I use Mendeley.
+
+I download papers to a 'Watch folder', located in my dropbox. Mendeley Desktop monitors this folder for me and searches for metadata automatically and I can edit metadata if it is inaccurate. I also have Mendeley set up to copy, rename, and relocate these files from my 'Watch folder' to a 'Library
+folder'. You can select what metadata goes into the naming structure. Both of these folders are in my Dropbox, so I have access to the papers anywhere I am. That system works well for me and a few others I know.
+
+I think at this point you should just try Zotero and Mendeley for a short amount of time and decide what you like more. I think it's a two-horse race between these software solutions if you want something free.
