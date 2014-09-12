@@ -77,7 +77,7 @@ In short, reference manager and repositories of PDFs and references have to be t
 
 ***
 
-+ 1 for Zotero, but  -1 for Mendeley. I've been using one or the other for around 4 years now, and I'm very happy with zotero: it's seen me through the bulk of my grad school career -- lots of papers, presentations, and now my dissertation as well. With Zotero, I've never lost a reference, and never felt like keeping my references organized and easy to retrieve was a problem.
++1 for Zotero, but  -1 for Mendeley. I've been using one or the other for around 4 years now, and I'm very happy with zotero: it's seen me through the bulk of my grad school career -- lots of papers, presentations, and now my dissertation as well. With Zotero, I've never lost a reference, and never felt like keeping my references organized and easy to retrieve was a problem.
 
 ***
 
