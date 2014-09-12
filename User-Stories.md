@@ -35,3 +35,11 @@ I'm looking for something with as minimal manual processing as possible, even if
 I've been stuck reading some fairly mathematical papers recently full of proofs and lemmas, etc, and it's annoying having to scroll back and forth to refer to the equations.
 
 What I would like to be able to do is to select a portion of a page (e.g. the definition of a lemma) and pull it out to a separate window. Then I can keep a window open with all the lemmas defined, while I continue reading the text of the paper.
+
+***
+
+Features I would like to have:
+- Fast full text search.
+- Extract the title of a pdf article and fetch bibtex from google schoolar.
+- Sometimes it's hard to extract the title from the pdf. In that case it would be cool to see if someone else from the community has already hand-labeled the pdf so you could just fetch the information from him.
+- To work on iPad.
