@@ -43,3 +43,16 @@ Features I would like to have:
 - Extract the title of a pdf article and fetch bibtex from google schoolar.
 - Sometimes it's hard to extract the title from the pdf. In that case it would be cool to see if someone else from the community has already hand-labeled the pdf so you could just fetch the information from him.
 - To work on iPad.
+
+***
+
+I use Mendeley a lot. I tried Zotero and few others but quickly gave up on them. To my opinion, Mendeley is currently one of the best reference managers out there, although it is difficult to predict what shape will it take in the future. Still, there are some features that I miss or that could be improved.
+
+First, the organization of papers. User can organize her papers in folders or/and tag them. Folders are great because of transparency and easy-to-explore hierarchy but have limits. Usually a paper belongs to several categories (such as ''gene function prediction'' and ''data integration'') but the paper can be placed in only one Mendeley folder/collection (either ''gene function'' or ''data integration''). So tags are better option. However, there is no clear representation of tags in Mendeley,  one can only filter the papers by tags. It would be great to have some intelligent visualization of tags, tag recommendation
+(there are plenty techniques for that), proper organizational structure etc.
+
+Second, citation management in any good reference manager should be ''perfect''. Mendeley nicely imports meta data information from PDFs and user can fill in the missing information through a form. But the exact way how Bibtex gets exported is hidden from the user. Often, some errors occur. One example are double '{' parentheses around title, journal or authors field in exported Bibtex entry. I would like to then correct such errors once and forever such that during next export of citations (for another paper) I would not have to check the Bibtex file manually all over again.
+
+Enough complaints, I really like the search function, both inside specific paper or in collection of documents. It works smoothly and fast. Also, it is easy to annotate papers with notes and share them with others via groups.
+
+Let me conclude with some ideas I would like to see in the future. Two examples are intelligent visualizations (knowledge graphs) and paper recommendation (Google Scholar works towards that). Web of Science can for a selected paper visualize its neighborhood (citation networks) but this works only at distance one, two at most and it is a static image :-(. Numerous improvements are possible. Say you are interested in deep learning. One could provide networks of papers related to deep learning that would update in ''real-time'' when new papers are published, see the hot topics of research, communities that are emerging and disappearing, papers that one have to read etc.
