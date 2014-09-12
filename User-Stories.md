@@ -75,4 +75,10 @@ As a personal/laboratory/institution bibliography manager (like ePrints):
 - add (or at least link) additional material to the publication ... videos, images ...
 
 New:
-- I really like the idea about adding notes to the pdf. A good reference manager should have an option of private notes, while public notes and discussions are really great for bibliography manager. 
+- I really like the idea about adding notes to the pdf. A good reference manager should have an option of private notes, while public notes and discussions are really great for bibliography manager.
+
+***
+
+I like reference managers. The best integration with authoring tools has probably EndNote, which is nicely integrated with Word. Recently I am using Mendeley Desktop and I like that you can import a PDF and it discovers everything about the paper (especially if it is from a journal, and its annotation is usually completely correct). Sente maybe has a little better interface, but it does not know the trick with PDFs like Mendeley: instead you go to a related website, eg. PubMed, and there you click on a link to add an article. You add PDF later. Mendeley knows how to export into BibTex. But it has serious bugs with cloud synchronization. Sente has also some bugs, which are fixed slowly (I could get it to work with references in Word).
+
+In short, reference manager and repositories of PDFs and references have to be tightly integrated. All above mentioned have some kind of social platform as well, but there are many many ways to make that much better. Links with recommendation systems are missing and systems for analysis of references.
