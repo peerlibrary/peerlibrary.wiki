@@ -2,7 +2,7 @@ _Various user stories of what they use and expect from PeerLibrary-like tools an
 
 ***
 
-I also have another consideration, which is that I plan to do a lot of my reading on the train, on a tablet, rather that on my laptop. zotero has a nice plugin called zotfile that will automatically copy selected papers into your dropbox or box.com folder that you can sync with your tablet, and here's the important part, copy them BACK when you are done, with the pdf annotations saved as notes. I anticipate this being very helpful for me although I haven't used it much yet.
+I plan to do a lot of my reading on the train, on a tablet, rather that on my laptop. Zotero has a nice plugin called zotfile that will automatically copy selected papers into your dropbox or box.com folder that you can sync with your tablet, and here's the important part, copy them BACK when you are done, with the pdf annotations saved as notes. I anticipate this being very helpful for me although I haven't used it much yet.
 
 ***
 
