@@ -56,3 +56,23 @@ Second, citation management in any good reference manager should be ''perfect''.
 Enough complaints, I really like the search function, both inside specific paper or in collection of documents. It works smoothly and fast. Also, it is easy to annotate papers with notes and share them with others via groups.
 
 Let me conclude with some ideas I would like to see in the future. Two examples are intelligent visualizations (knowledge graphs) and paper recommendation (Google Scholar works towards that). Web of Science can for a selected paper visualize its neighborhood (citation networks) but this works only at distance one, two at most and it is a static image :-(. Numerous improvements are possible. Say you are interested in deep learning. One could provide networks of papers related to deep learning that would update in ''real-time'' when new papers are published, see the hot topics of research, communities that are emerging and disappearing, papers that one have to read etc.
+
+***
+
+I am probably not using the correct terminology but I am considering a reference manager a tool that a person uses to keep a list of publications that can be used for citing in his/hers works and a bibliography manager as a website with original work published by a certain organization.
+
+As a personal reference manager (here I would like to have a mix of Zotero and Mendeley):
+- responsive (what I do not like about Zotero is that it is a Firefox plugin that slows down the entire browser).
+- well written metadata importers (Mendeley importers suck, Zotero is much better at that).
+- one click import from a website.
+- some kind of fast stand-alone desktop version would be nice (so having access to your data even when offline). Can also be HTML-based.
+- folders, organization, searching
+
+As a personal/laboratory/institution bibliography manager (like ePrints):
+- personalization (adding logos, custom domains).
+- organization (departments, people ...)
+- javascript API (e.g. being able to include list of your recent publications to your webpage using a js widget).
+- add (or at least link) additional material to the publication ... videos, images ...
+
+New:
+- I really like the idea about adding notes to the pdf. A good reference manager should have an option of private notes, while public notes and discussions are really great for bibliography manager. 
