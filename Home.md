@@ -1,1 +1,1 @@
-Welcome to the peerlibrary wiki!
+See the list on the right for all wiki pages.
