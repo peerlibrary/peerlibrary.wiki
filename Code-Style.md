@@ -17,14 +17,20 @@ For constant strings we are using single quotes (`'`) and for all user-exposed s
 
 We are trying to define clear APIs even internally. Private methods and fields (methods and fields not really designed to be accessed from outside) on objects should be prefixed with underscore (`_`). If you find a need to access private method or field directly, think about changing the API. Maybe subclassing, or by converting private method into public (and creating all necessary tests), or by defining a getter or setter for the field.
 
-One-sentence one-line comments do not have an ending dot. Multi-sentence comments should have grammatically correct punctuation. TODO comments should be one-line only and formatted exactly as:
+Both standalone one-sentence one-line comments and multi-sentence comments should have grammatically correct punctuation, ex., they should end with a dot. The only exception is for short after-the-line comments which do not have an ending dot:
+
+    Meteor.setTimeout ->
+      ...
+    , 10 # ms
+
+TODO comments should be one-line only, with grammatically correct punctuation, and formatted exactly as:
 
     # TODO: Description of a TODO
 
-Including leading spaces, `:` and space after `:`, so that they can be easily parsed. The TODO description should adhere to the same rules as comments.
+Including leading spaces, `:` and space after `:`, so that they can be easily parsed.
 
 Never set variables to `undefined`, instead, use `null`.
-
+w
 All errors that are thrown or passed to callbacks should all be instances of `Error`. They should not be instances of `Meteor.Error` unless they are errors meant to go over the wire via DDP. That is, only use a `Meteor.Error` to specifically tell the client something, not to indicate a programming error or an unexpected condition in common code.
 
 Because CoffeeScript returns automatically last value in the function, we explicitly add empty `return` to all event handlers, like:
@@ -71,7 +77,7 @@ We document templates with inline comments and TODOs where we do use spaces to m
 Commit messages
 ---------------
 
-Commit messages should be descriptive and full sentences. If possible, they should reference relevant tickets (by appending something like `See #123`) or even close them (`Fixes #123`). GitHub recognizes that. If longer commit message is suitable (which is always a good thing), first one line summary should be made (50 characters is a soft limit), followed by an empty line, followed by a multi-line message:
+Commit messages should be descriptive and full sentences, with grammatically correct punctuation. If possible, they should reference relevant tickets (by appending something like `See #123`) or even close them (`Fixes #123`). GitHub recognizes that. If longer commit message is suitable (which is always a good thing), first one line summary should be made (50 characters is a soft limit), followed by an empty line, followed by a multi-line message:
 
     Added artificially lowering of the height in IE. Fixes #123
     
