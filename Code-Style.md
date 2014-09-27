@@ -25,7 +25,7 @@ Both standalone one-sentence one-line comments and multi-sentence comments shoul
 
 TODO comments should be one-line only, with grammatically correct punctuation, and formatted exactly as:
 
-    # TODO: Description of a TODO
+    # TODO: Description of a TODO.
 
 Including leading spaces, `:` and space after `:`, so that they can be easily parsed.
 
@@ -67,7 +67,7 @@ Templates are written in HTML5 and [Handlebars](http://handlebarsjs.com/) extend
 
 We document templates with inline comments and TODOs where we do use spaces to make them more readable:
 
-    {{! TODO: Description of a TODO }}
+    {{! TODO: Description of a TODO. }}
     {{! General comment }}
     {{!
       Long comment with multiple lines.
