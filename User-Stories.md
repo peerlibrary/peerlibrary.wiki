@@ -100,3 +100,11 @@ I download papers to a 'Watch folder', located in my dropbox. Mendeley Desktop m
 folder'. You can select what metadata goes into the naming structure. Both of these folders are in my Dropbox, so I have access to the papers anywhere I am. That system works well for me and a few others I know.
 
 I think at this point you should just try Zotero and Mendeley for a short amount of time and decide what you like more. I think it's a two-horse race between these software solutions if you want something free.
+
+***
+
+For PeerLibrary, I'd like to have some Zotero features. I don't need to go on Zotero Website to add an article. It is easy to add article directly from the browser:
+
+![peerlibrary_zotero](https://cloud.githubusercontent.com/assets/585279/4463867/c718f0c8-48ce-11e4-8b18-c450033ee84d.png)
+
+I don't download the PDF and just catch it online. I can also work offline and read articles which is really convenient when you work in the train or elsewhere. With Zotero I don't like its metadata. Often its is totally missing but I think you are working on metadata crowdsourcing.
