@@ -352,3 +352,5 @@ To be added:
 [citoid](https://www.mediawiki.org/wiki/Citoid)
 
 [Common Libraries](http://commonlibraries.cc/)
+
+List of mane more: http://dirtdirectory.org/categories/annotation
