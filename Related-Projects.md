@@ -353,4 +353,4 @@ To be added:
 
 [Common Libraries](http://commonlibraries.cc/)
 
-List of mane more: http://dirtdirectory.org/categories/annotation
+List of many more: http://dirtdirectory.org/categories/annotation
