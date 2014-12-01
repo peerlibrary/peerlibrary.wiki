@@ -19,7 +19,19 @@ For database access we are using our reactive database layer called [PeerDB](htt
 meteor-middleware
 -----------------
 
-We use [meteor-middleware](https://github.com/peerlibrary/meteor-middleware) to define our publish endpoints. It allows easy post-processing and manipulation of published documents.
+We use [meteor-middleware](https://github.com/peerlibrary/meteor-middleware) to define our publish endpoints. It allows easy post-processing and manipulation of published documents. Read its documentation how to use it, but the most basic use case is that instead of doing:
+
+```
+Meteor.publish 'publish-name', (argument1, argument2) ->
+```
+
+You do:
+
+```
+new PublishEndpoint 'publish-name', (argument1, argument2) ->
+```
+
+The publish function code can stay the same and you can refer to Meteor documentation and other resources how to write publish functions.
 
 meteor-related and permissions
 ------------------------------
