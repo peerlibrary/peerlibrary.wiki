@@ -16,6 +16,11 @@ PeerDB
 
 For database access we are using our reactive database layer called [PeerDB](https://github.com/peerlibrary/meteor-peerdb) which provides additional features like references, generators, triggers, migrations. All database collections, documents and access should be done through PeerDB and not through Meteor collections API.
 
+meteor-middleware
+-----------------
+
+We use [meteor-middleware](https://github.com/peerlibrary/meteor-middleware) to define our publish endpoints. It allows easy post-processing and manipulation of published documents.
+
 meteor-related and permissions
 ------------------------------
 
