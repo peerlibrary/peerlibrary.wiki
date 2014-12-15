@@ -9,7 +9,7 @@ CoffeeScript
 
 Variables, functions, methods, fields are all in `lowerCamelCase` and classes in `UpperCamelCase`. `CONSTANTS_ARE_ALL_UPPER_CASE`. We always use `@` instead of `this`.
 
-CoffeeScript allows many parenthesis to not be used, but in practice this lead to many bugs in the past, so while we are trying to not use many parenthesis, if something is unclear to you how would be parsed, it might be to CoffeeScript as well, and use parenthesis. It is better to use parenthesis than to have a bug.
+CoffeeScript allows many parentheses to not be used, but in practice this led to many bugs in the past, so while we are trying to not use many parentheses, if something is unclear to you how would be parsed, it might be to CoffeeScript as well, and use parentheses. It is better to use parentheses than to have a bug.
 
 Similarly, CoffeeScript allows you to create objects just by indentation, which we try to use as much as possible.
 
