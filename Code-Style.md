@@ -30,7 +30,7 @@ TODO comments should be one-line only, with grammatically correct punctuation, a
 Including leading spaces, `:` and space after `:`, so that they can be easily parsed.
 
 Never set variables to `undefined`, instead, use `null`.
-w
+
 All errors that are thrown or passed to callbacks should all be instances of `Error`. They should not be instances of `Meteor.Error` unless they are errors meant to go over the wire via DDP. That is, only use a `Meteor.Error` to specifically tell the client something, not to indicate a programming error or an unexpected condition in common code.
 
 Because CoffeeScript returns automatically last value in the function, we explicitly add empty `return` to all event handlers, like:
