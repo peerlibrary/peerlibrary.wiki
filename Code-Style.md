@@ -35,7 +35,7 @@ All errors that are thrown or passed to callbacks should all be instances of `Er
 
 Because CoffeeScript returns automatically last value in the function, we explicitly add empty `return` to all event handlers, like:
 
-    return # Make sure CoffeeScript does not return anything
+    return # Make sure CoffeeScript does not return anything.
 
 Otherwise we might sometimes return `false` which influences how the event is processed afterwards. This would be very hard to debug.
 
