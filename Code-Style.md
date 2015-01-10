@@ -74,6 +74,15 @@ We document templates with inline comments and TODOs where we do use spaces to m
       Second line. Try to align them.
     }}
 
+### Namespacing
+
+Since Meteor currently does not have support for template namespaces and all template names are global, the naming convention is that `_` is used as a namespace separator. So for example in package `foo` with template `listBars`, the template should be named `foo_listBars`.
+
+Routes
+------
+
+Routes should be namespaced by using the `.` (dot) as a namespace separator. When used in packages, the first component should be the package name. For example if there is a package `foo` with route `list`, the route name should be `foo.list`.
+
 Commit messages
 ---------------
 
