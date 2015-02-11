@@ -17,29 +17,7 @@ General Guidelines
 
 Use blank lines to organize long code blocks into units of what they do. Often a block is preceded by a comment, explaining what the block does. 
 
-So-so:
-
-    calculateStockValue = (name, quantity) ->
-      symbol = searchForStockSymbol name
-      price = getQuote(symbol)?.lastTradePrice
-      return unless price
-      quantity * price    
-
-Better:
-
-    calculateStockValue = (companyName, stockQuantity) ->
-      # Look up stock price.
-      stockSymbol = searchForStockSymbol companyName
-      stockPrice = getQuote(stockSymbol)?.lastTradePrice
-  
-      return unless stockPrice
-
-      # Calculate stock value.
-      stockValue = stockQuantity * stockPrice  
-  
-      stockValue  
-  
-Breaking of code with blank lines helps someone new understand the code quicker when they read it. You are leaving little hints behind, what parts of code to understand as one unit, one step of your algorithm. Imagine you were writing the code to be published in an article and you try to make everything as easy to learn as possible. It's the same here, because we assume our teammates are going to use the code after us.
+This will help someone new understand the code quicker when they read it. You are leaving little hints behind, what parts of code to understand as one unit, one step of your algorithm. Imagine you were writing the code to be published in an article and you try to make everything as easy to learn as possible. It's the same here, because we assume our teammates are going to use the code after us.
 
 Comments always have one blank line before them, except when they are the first line of an indented block of code.
 
