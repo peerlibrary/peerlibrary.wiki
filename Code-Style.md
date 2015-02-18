@@ -236,6 +236,21 @@ Commit messages should be descriptive and full sentences, with grammatically cor
     higher than 2000m. By artificially lowering the height rendering
     now works again.
 
+File structure for packages
+---------------------------
+
+Files in each package should be structured in the following directories, based on their purpose:
+* `templates`
+* `client` – client-only code
+* `lib` – code for both
+* `server` – server-only code
+* `tests`
+* `private` – private [assets](http://docs.meteor.com/#/full/assets) files
+* `public` – public files
+* `style`
+ * `style/fonts` – custom glyph fonts
+* `vendor` – 3rd party files (but probably better to put them into their own packages)
+
 Terminology
 -----------
 
