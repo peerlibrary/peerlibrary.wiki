@@ -249,7 +249,7 @@ Files in each package should be structured in the following directories, based o
 * `public` – public files
 * `style`
  * `style/fonts` – custom glyph fonts
-* `vendor` – 3rd party files (but probably better to put them into their own packages)
+* `vendor` – 3rd party files (but probably better to put them into their own packages, or at least use git submodule)
 
 Terminology
 -----------
