@@ -24,6 +24,8 @@ If it is fun, it is good. Of course, just to the limits of freedoms of others.
 
 Formally, we strive to be organized as horizontally as possible, with common decision made consensually through constructive debate and arguments. However, we do understand that sometimes a hard call needs to be made, and we hope it will not be misused. Please hold each other accountable.
 
+As an insurance, PeerLibrary should always be completely [forkable](http://producingoss.com/en/social-infrastructure.html#forkability), without any patent assertions preventing that.
+
 We quarrel only when we think that a particular solution is better for PeerLibrary than the other; after an argument-based discussion we accept the better solution without any personal grudges. It is not important whose proposal was chosen/not chosen, because the solution belongs to the project, not the individual. Furthermore, if somebody does not like the proposal, this does not mean that the proposer is not liked as well. The proposer is not the proposal.
 
 We critically point out each other's mistakes so that everybody can learn and improve. [Everybody makes mistakes](http://www.codinghorror.com/blog/2006/05/the-ten-commandments-of-egoless-programming.html). More importantly, [your mistake is not you](http://blog.red-bean.com/sussman/?p=96).
@@ -37,8 +39,6 @@ Our desire is that the project will be used in ways we cannot even imagine today
 If PeerLibrary ever becomes an old institution trying to preserve its past, overlooking new ideas that only the future generations can see, we should let it die and allow new projects to flourish, for the sake of our own principles and the benefit of everyone.
 
 To prevent high losses if PeerLibrary dies for any reason, we should proactively work on decentralizing everything created, cooperating with existing projects and actively encouraging creation of new projects. We should have a plan who will take over data and other resources and commons created during the life of PeerLibrary.
-
-As an insurance, PeerLibrary should always be completely [forkable](http://producingoss.com/en/social-infrastructure.html#forkability), without any patent assertions preventing that.
 
 We should never be ashamed to integrate good ideas into PeerLibrary and we should be proud when somebody reuses and idea found in PeerLibrary.
 
