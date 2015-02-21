@@ -6,6 +6,7 @@ Fontello prepares:
 * 4 font files which go into `/public/fonts/`
 * the main css file which goes to `/client/css/lib/glyph.css` (we don't import IE variants)
 * a `config.json` file which is renamed to `glyph.json` and placed into `/client/css/lib/` as well.
+* a `LICENSE.txt` file which is renamed to `glyph-license.txt` and placed into `/client/css/lib/`.
 
 Adding new glyphs to the font
 -----------------------------
