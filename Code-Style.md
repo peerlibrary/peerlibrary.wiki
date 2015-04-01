@@ -78,13 +78,13 @@ This especially happens in nested function calls. `display getWidget(x, top), 10
 Other uses of parentheses:
 - Always for jQuery functions, because of chaining: ```$someElement.addClass('active').css(opacity:x)```. Do it even if it's just one call (we might need to add another later): ```$otherElement.removeClass('disabled')```.
 
-  The exception is when we're constructing a parameter with indentation:
+  This applies to multiline code as well.
   ```
-  $someElement.css
+  $someElement.css(
     left: 0
     top: 0
+  )
   ```
-  In that case only do parenthesis if you are actually using chaining:
   ```
   $someElement.css(
     left: 0
